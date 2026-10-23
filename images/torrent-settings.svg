@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="760" height="720" rx="28" fill="#FDF8FD"/>
-<path d="M80,46 L68,58 L80,70 M68,58 H90" fill="none" stroke="#1D1B20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(66.0,46.0) scale(1.0)" fill="#1D1B20"><path d="M19 11H7.83l4.88-4.88c.39-.39.39-1.03 0-1.42a.996.996 0 0 0-1.41 0l-6.59 6.59a.996.996 0 0 0 0 1.41l6.59 6.59a.996.996 0 1 0 1.41-1.41L7.83 13H19c.55 0 1-.45 1-1s-.45-1-1-1z"/></g>
 <text x="112" y="66" font-size="24" font-weight="500" fill="#1D1B20" text-anchor="start">P2P Streaming</text>
-<circle cx="680" cy="58" r="11" fill="none" stroke="#49454F" stroke-width="2.2"/>
-<text x="680" y="63" font-size="15" font-weight="700" fill="#49454F" text-anchor="middle">?</text>
+<g transform="translate(668.0,46.0) scale(1.0)" fill="#49454F"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-4h2v2h-2zm1.61-9.96c-2.06-.3-3.88.97-4.43 2.79-.18.58.26 1.17.87 1.17h.2c.41 0 .74-.29.88-.67.32-.89 1.27-1.5 2.3-1.28.95.2 1.65 1.13 1.57 2.1-.1 1.34-1.62 1.63-2.45 2.88 0 .01-.01.01-.01.02-.01.02-.02.03-.03.05-.09.15-.18.32-.25.5-.01.03-.03.05-.04.08-.01.02-.01.04-.02.07-.12.34-.2.75-.2 1.25h2c0-.42.11-.77.28-1.07.02-.03.03-.06.05-.09.08-.14.18-.27.28-.39.01-.01.02-.03.03-.04.1-.12.21-.23.33-.34.96-.91 2.26-1.65 1.99-3.56-.24-1.74-1.61-3.21-3.35-3.47z"/></g>
 <line x1="730" y1="58" x2="694" y2="58" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="694" cy="58" r="4" fill="#E8710A"/>
 <circle cx="730" cy="58" r="13" fill="#E8710A"/>
@@ -12,7 +11,6 @@
 <text x="92" y="140" font-size="19" font-weight="500" fill="#21005D" text-anchor="start">P2P Streaming</text>
 <rect x="620" y="118" width="52" height="32" rx="16" fill="#6750A4" />
 <circle cx="656" cy="134" r="12" fill="#FFFFFF"/>
-<path d="M650,134 L654,138 L662,130" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="30" y1="134" x2="60" y2="134" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="134" r="4" fill="#E8710A"/>
 <circle cx="30" cy="134" r="13" fill="#E8710A"/>
@@ -45,35 +43,34 @@
 <text x="78" y="412" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Fetch the file list of the top torrent results while you browse sources</text>
 <rect x="628" y="380" width="52" height="32" rx="16" fill="#6750A4" />
 <circle cx="664" cy="396" r="12" fill="#FFFFFF"/>
-<path d="M658,396 L662,400 L670,392" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="30" y1="396" x2="60" y2="396" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="396" r="4" fill="#E8710A"/>
 <circle cx="30" cy="396" r="13" fill="#E8710A"/>
 <text x="30" y="401" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
 <text x="78" y="458" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">External torrent server</text>
 <text x="78" y="479" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Not set. Torrents play through Provenio's own engine.</text>
-<path d="M672,457 L678,463 L672,469" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(663.0,451.0) scale(1.0)" fill="#49454F"><path d="M9.29 15.88 13.17 12 9.29 8.12a.996.996 0 1 1 1.41-1.41l4.59 4.59c.39.39.39 1.02 0 1.41L10.7 17.3a.996.996 0 0 1-1.41 0c-.38-.39-.39-1.03 0-1.42z"/></g>
 <line x1="30" y1="463" x2="60" y2="463" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="463" r="4" fill="#E8710A"/>
 <circle cx="30" cy="463" r="13" fill="#E8710A"/>
 <text x="30" y="468" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
 <text x="78" y="525" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent profile</text>
 <text x="78" y="546" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Balanced</text>
-<path d="M672,524 L678,530 L672,536" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(663.0,518.0) scale(1.0)" fill="#49454F"><path d="M9.29 15.88 13.17 12 9.29 8.12a.996.996 0 1 1 1.41-1.41l4.59 4.59c.39.39.39 1.02 0 1.41L10.7 17.3a.996.996 0 0 1-1.41 0c-.38-.39-.39-1.03 0-1.42z"/></g>
 <line x1="30" y1="530" x2="60" y2="530" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="530" r="4" fill="#E8710A"/>
 <circle cx="30" cy="530" r="13" fill="#E8710A"/>
 <text x="30" y="535" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
 <text x="78" y="592" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent cache size</text>
 <text x="78" y="613" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">5 GB. The torrent that is playing can use more until it stops.</text>
-<path d="M672,591 L678,597 L672,603" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(663.0,585.0) scale(1.0)" fill="#49454F"><path d="M9.29 15.88 13.17 12 9.29 8.12a.996.996 0 1 1 1.41-1.41l4.59 4.59c.39.39.39 1.02 0 1.41L10.7 17.3a.996.996 0 0 1-1.41 0c-.38-.39-.39-1.03 0-1.42z"/></g>
 <line x1="30" y1="597" x2="60" y2="597" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="597" r="4" fill="#E8710A"/>
 <circle cx="30" cy="597" r="13" fill="#E8710A"/>
 <text x="30" y="602" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
 <text x="78" y="659" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent details refresh</text>
 <text x="78" y="680" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">1 second</text>
-<path d="M672,658 L678,664 L672,670" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(663.0,652.0) scale(1.0)" fill="#49454F"><path d="M9.29 15.88 13.17 12 9.29 8.12a.996.996 0 1 1 1.41-1.41l4.59 4.59c.39.39.39 1.02 0 1.41L10.7 17.3a.996.996 0 0 1-1.41 0c-.38-.39-.39-1.03 0-1.42z"/></g>
 <line x1="30" y1="664" x2="60" y2="664" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
 <circle cx="60" cy="664" r="4" fill="#E8710A"/>
 <circle cx="30" cy="664" r="13" fill="#E8710A"/>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="430" rx="28" fill="#FDF8FD"/>
+<rect x="30" y="60" width="220" height="250" rx="24" fill="#ECE6F0" />
+<text x="50" y="100" font-size="16" font-weight="500" fill="#1D1B20" text-anchor="start">Open configuration</text>
+<text x="50" y="122" font-size="16" font-weight="500" fill="#1D1B20" text-anchor="start">page?</text>
+<text x="50" y="156" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">This addon has a</text>
+<text x="50" y="176" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">configuration page.</text>
+<text x="50" y="196" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Open it in your browser?</text>
+<text x="160" y="280" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">No</text>
+<text x="215" y="280" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">Yes</text>
+<circle cx="140" cy="40" r="13" fill="#E8710A"/>
+<text x="140" y="45" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="270" y="60" width="220" height="250" rx="18" fill="#FFFFFF" stroke="#CAC4D0" stroke-width="1.5"/>
+<rect x="270" y="60" width="220" height="34" rx="18" fill="#E6E0E9" />
+<rect x="270" y="76" width="220" height="18" rx="0" fill="#E6E0E9" />
+<text x="284" y="82" font-size="11" font-weight="400" fill="#49454F" text-anchor="start">addon.example/configure</text>
+<text x="286" y="120" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Providers</text>
+<text x="286" y="136" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">YTS, EZTV, 1337x</text>
+<text x="286" y="158" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Quality</text>
+<text x="286" y="174" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">Exclude 480p</text>
+<text x="286" y="196" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Debrid</text>
+<text x="286" y="212" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">Real-Debrid</text>
+<text x="286" y="234" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">API key</text>
+<text x="286" y="250" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">••••••••</text>
+<rect x="320" y="272" width="120" height="28" rx="14" fill="#6750A4" />
+<text x="380" y="291" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">Install</text>
+<circle cx="380" cy="40" r="13" fill="#E8710A"/>
+<text x="380" y="45" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="510" y="60" width="220" height="250" rx="24" fill="#ECE6F0" />
+<text x="530" y="104" font-size="16" font-weight="500" fill="#1D1B20" text-anchor="start">Addon Installed</text>
+<text x="530" y="138" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Torrentio RD was</text>
+<text x="530" y="158" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">validated and added</text>
+<text x="530" y="178" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">successfully.</text>
+<text x="690" y="280" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">Done</text>
+<circle cx="620" cy="40" r="13" fill="#E8710A"/>
+<text x="620" y="45" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<g transform="translate(248.0,173.0) scale(1.0)" fill="#49454F"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></g>
+<g transform="translate(488.0,173.0) scale(1.0)" fill="#49454F"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></g>
+<text x="30" y="356" font-size="13.5" font-weight="400" fill="#49454F" text-anchor="start">The new address is added as a new addon at the end of the list. Delete the old one.</text>
+<text x="30" y="384" font-size="13.5" font-weight="500" fill="#B3261E" text-anchor="start">Your settings live in the address, so Copy URL gives anyone your setup, debrid key included.</text>
+</svg>

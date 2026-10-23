@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="458" viewBox="0 0 760 458" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="458" rx="28" fill="#FDF8FD"/>
+<text x="64" y="44" font-size="14" font-weight="600" fill="#6750A4" text-anchor="start">https://example.org/manifest.json</text>
+<rect x="60" y="60" width="640" height="368" rx="22" fill="#F1ECF4" />
+<text x="84" y="92" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">{</text>
+<text x="84" y="118" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "id": "org.example.movies",</text>
+<line x1="30" y1="113" x2="60" y2="113" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="113" r="4" fill="#E8710A"/>
+<circle cx="30" cy="113" r="13" fill="#E8710A"/>
+<text x="30" y="118" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="84" y="144" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "name": "Example Movies",</text>
+<text x="84" y="170" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "version": "1.2.0",</text>
+<text x="84" y="196" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "resources": ["catalog", "meta", "stream"],</text>
+<line x1="30" y1="191" x2="60" y2="191" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="191" r="4" fill="#E8710A"/>
+<circle cx="30" cy="191" r="13" fill="#E8710A"/>
+<text x="30" y="196" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="84" y="222" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "types": ["movie", "series"],</text>
+<line x1="30" y1="217" x2="60" y2="217" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="217" r="4" fill="#E8710A"/>
+<circle cx="30" cy="217" r="13" fill="#E8710A"/>
+<text x="30" y="222" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="84" y="248" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "idPrefixes": ["tt"],</text>
+<line x1="30" y1="243" x2="60" y2="243" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="243" r="4" fill="#E8710A"/>
+<circle cx="30" cy="243" r="13" fill="#E8710A"/>
+<text x="30" y="248" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="84" y="274" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "catalogs": [</text>
+<line x1="30" y1="269" x2="60" y2="269" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="269" r="4" fill="#E8710A"/>
+<circle cx="30" cy="269" r="13" fill="#E8710A"/>
+<text x="30" y="274" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="84" y="300" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">    { "type": "movie", "id": "top", "name": "Popular",</text>
+<text x="84" y="326" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">      "extra": [{ "name": "search" }, { "name": "genre" }] }</text>
+<text x="84" y="352" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  ],</text>
+<text x="84" y="378" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">  "behaviorHints": { "configurable": true }</text>
+<line x1="30" y1="373" x2="60" y2="373" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="373" r="4" fill="#E8710A"/>
+<circle cx="30" cy="373" r="13" fill="#E8710A"/>
+<text x="30" y="378" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="84" y="404" font-size="14" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#1D1B20" xml:space="preserve">}</text>
+</svg>

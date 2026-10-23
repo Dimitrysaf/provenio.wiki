@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="470" rx="28" fill="#FDF8FD"/>
+<rect x="96" y="209" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="154" cy="216" r="2.5" fill="#625B71"/>
+<rect x="96" y="227" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="154" cy="234" r="2.5" fill="#625B71"/>
+<rect x="96" y="245" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="154" cy="252" r="2.5" fill="#625B71"/>
+<text x="130" y="281" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Stream addon</text>
+<line x1="176" y1="235" x2="247.4" y2="104.7" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M250,100 L249.5,109.0 L242.7,105.2 Z" fill="#49454F"/>
+<rect x="260" y="70" width="440" height="74" rx="20" fill="#F1ECF4" />
+<rect x="280.0" y="80" width="70.96000000000001" height="26" rx="13" fill="#FFD8E4" />
+<text x="315.48" y="98" font-size="13" font-weight="600" fill="#31111D" text-anchor="middle">Torrent</text>
+<text x="390" y="99" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">infoHash + file number</text>
+<text x="280" y="128" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Played by downloading pieces from other people (P2P).</text>
+<line x1="176" y1="235" x2="245.1" y2="202.3" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M250,200 L244.3,207.0 L241.0,199.9 Z" fill="#49454F"/>
+<rect x="260" y="170" width="440" height="74" rx="20" fill="#F1ECF4" />
+<rect x="280.0" y="180" width="63.68000000000001" height="26" rx="13" fill="#EADDFF" />
+<text x="311.84000000000003" y="198" font-size="13" font-weight="600" fill="#21005D" text-anchor="middle">Debrid</text>
+<text x="390" y="199" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">https://…/movie.mkv</text>
+<text x="280" y="228" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">A paid service downloads the torrent and sends it to you over HTTPS.</text>
+<line x1="176" y1="235" x2="245.9" y2="296.4" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M250,300 L241.3,297.6 L246.5,291.7 Z" fill="#49454F"/>
+<rect x="260" y="270" width="440" height="74" rx="20" fill="#F1ECF4" />
+<rect x="280.0" y="280" width="63.68000000000001" height="26" rx="13" fill="#E8DEF8" />
+<text x="311.84000000000003" y="298" font-size="13" font-weight="600" fill="#1D192B" text-anchor="middle">Direct</text>
+<text x="390" y="299" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">https://…/movie.mp4</text>
+<text x="280" y="328" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">A link straight to a video file or stream on a server.</text>
+<line x1="176" y1="235" x2="247.8" y2="395.1" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M250,400 L243.1,394.2 L250.3,391.0 Z" fill="#49454F"/>
+<rect x="260" y="370" width="440" height="74" rx="20" fill="#F1ECF4" />
+<rect x="280.0" y="380" width="78.24000000000001" height="26" rx="13" fill="#E6E0E9" />
+<text x="319.12" y="398" font-size="13" font-weight="600" fill="#49454F" text-anchor="middle">External</text>
+<text x="390" y="399" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">externalUrl or YouTube ID</text>
+<text x="280" y="428" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Opens outside the player, or plays a trailer-style video.</text>
+</svg>

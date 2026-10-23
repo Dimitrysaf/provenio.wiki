@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="362" viewBox="0 0 760 362" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="760" height="362" rx="28" fill="#FDF8FD"/>
 <rect x="60" y="30" width="640" height="66" rx="22" fill="#2E7D32" fill-opacity="0.12"/>
-<circle cx="90" cy="63" r="14" fill="none"/>
-<circle cx="90" cy="63" r="9" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M86,63 L89,66 L95,59" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(79.0,52.0) scale(0.9166666666666666)" fill="#2E7D32"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM9.29 16.29 5.7 12.7a.996.996 0 1 1 1.41-1.41L10 14.17l6.88-6.88a.996.996 0 1 1 1.41 1.41l-7.59 7.59a.996.996 0 0 1-1.41 0z"/></g>
 <text x="118" y="58" font-size="15" font-weight="600" fill="#2E7D32" text-anchor="start">Connection stable</text>
 <text x="118" y="80" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Downloading fast enough to keep up with playback.</text>
 <line x1="30" y1="63" x2="60" y2="63" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
@@ -10,8 +9,7 @@
 <circle cx="30" cy="63" r="13" fill="#E8710A"/>
 <text x="30" y="68" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
 <rect x="60" y="108" width="640" height="66" rx="22" fill="#6750A4" fill-opacity="0.12"/>
-<circle cx="90" cy="141" r="14" fill="none"/>
-<path d="M84,133 H96 M84,149 H96 M85,133 L95,149 M95,133 L85,149" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(79.0,130.0) scale(0.9166666666666666)" fill="#6750A4"><path d="M8 2c-1.1 0-2 .9-2 2l.01 3.18c0 .53.21 1.03.58 1.41L10 12l-3.41 3.43c-.37.37-.58.88-.58 1.41L6 20c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2v-3.16c0-.53-.21-1.04-.58-1.41L14 12l3.41-3.4c.38-.38.59-.89.59-1.42V4c0-1.1-.9-2-2-2H8zm8 14.91V19c0 .55-.45 1-1 1H9c-.55 0-1-.45-1-1v-2.09c0-.27.11-.52.29-.71L12 12.5l3.71 3.71c.18.18.29.44.29.7z"/></g>
 <text x="118" y="136" font-size="15" font-weight="600" fill="#6750A4" text-anchor="start">Getting torrent info</text>
 <text x="118" y="158" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Asking peers for the list of files in this torrent.</text>
 <line x1="30" y1="141" x2="60" y2="141" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
@@ -19,8 +17,7 @@
 <circle cx="30" cy="141" r="13" fill="#E8710A"/>
 <text x="30" y="146" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
 <rect x="60" y="186" width="640" height="66" rx="22" fill="#B26A00" fill-opacity="0.12"/>
-<circle cx="90" cy="219" r="14" fill="none"/>
-<circle cx="87" cy="215" r="3.5" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M81,226 Q87,218 93,226" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="216" r="2.8" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M95,221 Q99,221 100,225" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(79.0,208.0) scale(0.9166666666666666)" fill="#B26A00"><path d="M12 12.75c1.63 0 3.07.39 4.24.9 1.08.48 1.76 1.56 1.76 2.73V17c0 .55-.45 1-1 1H7c-.55 0-1-.45-1-1v-.61c0-1.18.68-2.26 1.76-2.73 1.17-.52 2.61-.91 4.24-.91zM4 13c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm1.13 1.1c-.37-.06-.74-.1-1.13-.1-.99 0-1.93.21-2.78.58A2.01 2.01 0 0 0 0 16.43V17c0 .55.45 1 1 1h3.5v-1.61c0-.83.23-1.61.63-2.29zM20 13c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm4 3.43c0-.81-.48-1.53-1.22-1.85A6.95 6.95 0 0 0 20 14c-.39 0-.76.04-1.13.1.4.68.63 1.46.63 2.29V18H23c.55 0 1-.45 1-1v-.57zM12 6c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/></g>
 <text x="118" y="214" font-size="15" font-weight="600" fill="#B26A00" text-anchor="start">Few seeders</text>
 <text x="118" y="236" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Few people share this torrent. Loading may be slow.</text>
 <line x1="30" y1="219" x2="60" y2="219" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
@@ -28,8 +25,7 @@
 <circle cx="30" cy="219" r="13" fill="#E8710A"/>
 <text x="30" y="224" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
 <rect x="60" y="264" width="640" height="66" rx="22" fill="#B3261E" fill-opacity="0.12"/>
-<circle cx="90" cy="297" r="14" fill="none"/>
-<circle cx="90" cy="293" r="4" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M83,305 Q90,298 97,305 M81,288 L99,306" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(79.0,286.0) scale(0.9166666666666666)" fill="#B3261E"><path d="M8.65 5.82a3.999 3.999 0 1 1 5.53 5.53L8.65 5.82zM20 17.17c-.02-1.1-.63-2.11-1.61-2.62-.54-.28-1.13-.54-1.77-.76L20 17.17zm.49 3.32L3.51 3.51A.996.996 0 1 0 2.1 4.92l8.18 8.18c-1.82.23-3.41.8-4.7 1.46C4.6 15.08 4 16.11 4 17.22V20h13.17l1.9 1.9c.39.39 1.02.39 1.41 0 .4-.39.4-1.02.01-1.41z"/></g>
 <text x="118" y="292" font-size="15" font-weight="600" fill="#B3261E" text-anchor="start">No peers</text>
 <text x="118" y="314" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Couldn't connect to anyone sharing this torrent. It may be dead.</text>
 <line x1="30" y1="297" x2="60" y2="297" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
