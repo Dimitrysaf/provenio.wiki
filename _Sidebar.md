@@ -9,6 +9,7 @@
 - [[Device sync|Device-Sync]]
 - [[Tracking with Trakt and Simkl|Tracking]]
 - [[Casting to a TV|Casting]]
+- [[Torrents]]
 
 **Help**
 - [[Troubleshooting]]
