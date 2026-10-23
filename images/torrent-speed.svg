@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="470" rx="28" fill="#FDF8FD"/>
+<text x="64" y="52" font-size="22" font-weight="500" fill="#1D1B20" text-anchor="start">Big.Buck.Bunny.2160p.mkv</text>
+<circle cx="644" cy="46" r="11" fill="none" stroke="#49454F" stroke-width="2.2"/>
+<text x="644" y="51" font-size="15" font-weight="700" fill="#49454F" text-anchor="middle">?</text>
+<path d="M686,40 L698,52 M698,40 L686,52" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="644" y1="95" x2="644" y2="60" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="644" cy="60" r="4" fill="#E8710A"/>
+<circle cx="644" cy="95" r="13" fill="#E8710A"/>
+<text x="644" y="100" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="60" y="104" width="640" height="64" rx="22" fill="#2E7D321F" />
+<circle cx="90" cy="136" r="14" fill="none"/>
+<circle cx="90" cy="136" r="9" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M86,136 L89,139 L95,132" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="130" font-size="15" font-weight="600" fill="#2E7D32" text-anchor="start">Connection stable</text>
+<text x="118" y="152" font-size="14" font-weight="400" fill="#1D1B20" text-anchor="start">Downloading fast enough to keep up with playback.</text>
+<line x1="30" y1="136" x2="60" y2="136" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="136" r="4" fill="#E8710A"/>
+<circle cx="30" cy="136" r="13" fill="#E8710A"/>
+<text x="30" y="141" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="60" y="184" width="640" height="260" rx="22" fill="#F1ECF4" />
+<circle cx="100" cy="230" r="20" fill="#EADDFF"/>
+<path d="M100,222 V238 M94,232 L100,238 L106,232" fill="none" stroke="#21005D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132" y="226" font-size="20" font-weight="600" fill="#1D1B20" text-anchor="start">4.8 MB/s</text>
+<text x="132" y="246" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Download</text>
+<circle cx="420" cy="230" r="20" fill="#FFD8E4"/>
+<path d="M420,238 V222 M414,228 L420,222 L426,228" fill="none" stroke="#31111D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="452" y="226" font-size="20" font-weight="600" fill="#1D1B20" text-anchor="start">310 KB/s</text>
+<text x="452" y="246" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Upload</text>
+<line x1="30" y1="230" x2="80" y2="230" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="80" cy="230" r="4" fill="#E8710A"/>
+<circle cx="30" cy="230" r="13" fill="#E8710A"/>
+<text x="30" y="235" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="605" y1="230" x2="540" y2="226" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="540" cy="226" r="4" fill="#E8710A"/>
+<circle cx="605" cy="230" r="13" fill="#E8710A"/>
+<text x="605" y="235" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<line x1="80" y1="422" x2="680" y2="422" stroke="#CAC4D0" stroke-width="1.5"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6750A4" stop-opacity="0.32"/><stop offset="1" stop-color="#6750A4" stop-opacity="0"/></linearGradient></defs>
+<path d="M80.0,401.0 C100.0,401.0 100.0,394.0 120.0,394.0 C140.0,394.0 140.0,373.0 160.0,373.0 C180.0,373.0 180.0,380.0 200.0,380.0 C220.0,380.0 220.0,345.0 240.0,345.0 C260.0,345.0 260.0,335.2 280.0,335.2 C300.0,335.2 300.0,340.8 320.0,340.8 C340.0,340.8 340.0,324.0 360.0,324.0 C380.0,324.0 380.0,329.6 400.0,329.6 C420.0,329.6 420.0,310.0 440.0,310.0 C460.0,310.0 460.0,318.4 480.0,318.4 C500.0,318.4 500.0,301.6 520.0,301.6 C540.0,301.6 540.0,312.8 560.0,312.8 C580.0,312.8 580.0,296.0 600.0,296.0 C620.0,296.0 620.0,304.4 640.0,304.4 C660.0,304.4 660.0,298.8 680.0,298.8 L680,422 L80,422 Z" fill="url(#g)"/>
+<path d="M80.0,401.0 C100.0,401.0 100.0,394.0 120.0,394.0 C140.0,394.0 140.0,373.0 160.0,373.0 C180.0,373.0 180.0,380.0 200.0,380.0 C220.0,380.0 220.0,345.0 240.0,345.0 C260.0,345.0 260.0,335.2 280.0,335.2 C300.0,335.2 300.0,340.8 320.0,340.8 C340.0,340.8 340.0,324.0 360.0,324.0 C380.0,324.0 380.0,329.6 400.0,329.6 C420.0,329.6 420.0,310.0 440.0,310.0 C460.0,310.0 460.0,318.4 480.0,318.4 C500.0,318.4 500.0,301.6 520.0,301.6 C540.0,301.6 540.0,312.8 560.0,312.8 C580.0,312.8 580.0,296.0 600.0,296.0 C620.0,296.0 620.0,304.4 640.0,304.4 C660.0,304.4 660.0,298.8 680.0,298.8" fill="none" stroke="#6750A4" stroke-width="3" stroke-linecap="round"/>
+<path d="M80.0,419.2 C100.0,419.2 100.0,417.8 120.0,417.8 C140.0,417.8 140.0,415.0 160.0,415.0 C180.0,415.0 180.0,416.4 200.0,416.4 C220.0,416.4 220.0,410.8 240.0,410.8 C260.0,410.8 260.0,408.0 280.0,408.0 C300.0,408.0 300.0,412.2 320.0,412.2 C340.0,412.2 340.0,405.2 360.0,405.2 C380.0,405.2 380.0,408.0 400.0,408.0 C420.0,408.0 420.0,402.4 440.0,402.4 C460.0,402.4 460.0,406.6 480.0,406.6 C500.0,406.6 500.0,401.0 520.0,401.0 C540.0,401.0 540.0,403.8 560.0,403.8 C580.0,403.8 580.0,399.6 600.0,399.6 C620.0,399.6 620.0,405.2 640.0,405.2 C660.0,405.2 660.0,402.4 680.0,402.4" fill="none" stroke="#7D5260" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="330" x2="86" y2="382" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="86" cy="382" r="4" fill="#E8710A"/>
+<circle cx="30" cy="330" r="13" fill="#E8710A"/>
+<text x="30" y="335" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+</svg>

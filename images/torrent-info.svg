@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="621" viewBox="0 0 760 621" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="621" rx="28" fill="#FDF8FD"/>
+<text x="68" y="40" font-size="14" font-weight="600" fill="#6750A4" text-anchor="start">Torrent</text>
+<path d="M82,56 H678 Q700,56 700,78 V115 Q700,120 695,120 H65 Q60,120 60,115 V78 Q60,56 82,56 Z" fill="#F1ECF4"/>
+<path d="M65,123 H695 Q700,123 700,128 V170 Q700,175 695,175 H65 Q60,175 60,170 V128 Q60,123 65,123 Z" fill="#F1ECF4"/>
+<path d="M65,178 H695 Q700,178 700,183 V225 Q700,230 695,230 H65 Q60,230 60,225 V183 Q60,178 65,178 Z" fill="#F1ECF4"/>
+<path d="M65,233 H695 Q700,233 700,238 V280 Q700,285 695,285 H65 Q60,285 60,280 V238 Q60,233 65,233 Z" fill="#F1ECF4"/>
+<path d="M65,288 H695 Q700,288 700,293 V335 Q700,340 695,340 H65 Q60,340 60,335 V293 Q60,288 65,288 Z" fill="#F1ECF4"/>
+<path d="M65,343 H695 Q700,343 700,348 V390 Q700,395 695,395 H65 Q60,395 60,390 V348 Q60,343 65,343 Z" fill="#F1ECF4"/>
+<path d="M65,398 H695 Q700,398 700,403 V445 Q700,450 695,450 H65 Q60,450 60,445 V403 Q60,398 65,398 Z" fill="#F1ECF4"/>
+<path d="M65,453 H695 Q700,453 700,458 V512 Q700,517 695,517 H65 Q60,517 60,512 V458 Q60,453 65,453 Z" fill="#F1ECF4"/>
+<path d="M65,520 H695 Q700,520 700,525 V562 Q700,584 678,584 H82 Q60,584 60,562 V525 Q60,520 65,520 Z" fill="#F1ECF4"/>
+<text x="78" y="83" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">File</text>
+<text x="78" y="104" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Big.Buck.Bunny.2160p.mkv</text>
+<text x="682" y="93.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">3.94 GB</text>
+<line x1="30" y1="88.0" x2="60" y2="88.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="88.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="88.0" r="13" fill="#E8710A"/>
+<text x="30" y="93.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="78" y="154.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Size</text>
+<text x="682" y="154.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">4.02 GB</text>
+<line x1="30" y1="149.0" x2="60" y2="149.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="149.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="149.0" r="13" fill="#E8710A"/>
+<text x="30" y="154.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="78" y="209.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Files in torrent</text>
+<text x="682" y="209.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">3</text>
+<line x1="30" y1="204.0" x2="60" y2="204.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="204.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="204.0" r="13" fill="#E8710A"/>
+<text x="30" y="209.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="78" y="264.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Pieces</text>
+<text x="682" y="264.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">1,024 × 4 MB</text>
+<line x1="30" y1="259.0" x2="60" y2="259.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="259.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="259.0" r="13" fill="#E8710A"/>
+<text x="30" y="264.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="78" y="319.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">State</text>
+<text x="682" y="319.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">Downloading</text>
+<line x1="30" y1="314.0" x2="60" y2="314.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="314.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="314.0" r="13" fill="#E8710A"/>
+<text x="30" y="319.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="78" y="374.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Active for</text>
+<text x="682" y="374.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">6m 12s</text>
+<line x1="30" y1="369.0" x2="60" y2="369.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="369.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="369.0" r="13" fill="#E8710A"/>
+<text x="30" y="374.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="78" y="429.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Next announce</text>
+<text x="682" y="429.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">In 28m 40s</text>
+<line x1="30" y1="424.0" x2="60" y2="424.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="424.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="424.0" r="13" fill="#E8710A"/>
+<text x="30" y="429.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="78" y="480" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Current tracker</text>
+<text x="78" y="501" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">udp://tracker.example.org:1337/announce</text>
+<line x1="30" y1="485.0" x2="60" y2="485.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="485.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="485.0" r="13" fill="#E8710A"/>
+<text x="30" y="490.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="78" y="547" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Info hash</text>
+<text x="78" y="568" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">dd8255ecdc7ca55fb0bbf81323d87062db1f6d1c</text>
+<line x1="30" y1="552.0" x2="60" y2="552.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="552.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="552.0" r="13" fill="#E8710A"/>
+<text x="30" y="557.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+</svg>

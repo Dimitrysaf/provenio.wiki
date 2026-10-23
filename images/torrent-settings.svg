@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="720" rx="28" fill="#FDF8FD"/>
+<path d="M80,46 L68,58 L80,70 M68,58 H90" fill="none" stroke="#1D1B20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="66" font-size="24" font-weight="500" fill="#1D1B20" text-anchor="start">P2P Streaming</text>
+<circle cx="680" cy="58" r="11" fill="none" stroke="#49454F" stroke-width="2.2"/>
+<text x="680" y="63" font-size="15" font-weight="700" fill="#49454F" text-anchor="middle">?</text>
+<line x1="730" y1="58" x2="694" y2="58" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="694" cy="58" r="4" fill="#E8710A"/>
+<circle cx="730" cy="58" r="13" fill="#E8710A"/>
+<text x="730" y="63" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="60" y="96" width="640" height="76" rx="38" fill="#EADDFF" />
+<text x="92" y="140" font-size="19" font-weight="500" fill="#21005D" text-anchor="start">P2P Streaming</text>
+<rect x="620" y="118" width="52" height="32" rx="16" fill="#6750A4" />
+<circle cx="656" cy="134" r="12" fill="#FFFFFF"/>
+<path d="M650,134 L654,138 L662,130" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="134" x2="60" y2="134" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="134" r="4" fill="#E8710A"/>
+<circle cx="30" cy="134" r="13" fill="#E8710A"/>
+<text x="30" y="139" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="68" y="214" font-size="14" font-weight="600" fill="#6750A4" text-anchor="start">Options</text>
+<path d="M82,230 H678 Q700,230 700,252 V289 Q700,294 695,294 H65 Q60,294 60,289 V252 Q60,230 82,230 Z" fill="#F1ECF4"/>
+<path d="M65,297 H695 Q700,297 700,302 V356 Q700,361 695,361 H65 Q60,361 60,356 V302 Q60,297 65,297 Z" fill="#F1ECF4"/>
+<path d="M65,364 H695 Q700,364 700,369 V423 Q700,428 695,428 H65 Q60,428 60,423 V369 Q60,364 65,364 Z" fill="#F1ECF4"/>
+<path d="M65,431 H695 Q700,431 700,436 V490 Q700,495 695,495 H65 Q60,495 60,490 V436 Q60,431 65,431 Z" fill="#F1ECF4"/>
+<path d="M65,498 H695 Q700,498 700,503 V557 Q700,562 695,562 H65 Q60,562 60,557 V503 Q60,498 65,498 Z" fill="#F1ECF4"/>
+<path d="M65,565 H695 Q700,565 700,570 V624 Q700,629 695,629 H65 Q60,629 60,624 V570 Q60,565 65,565 Z" fill="#F1ECF4"/>
+<path d="M65,632 H695 Q700,632 700,637 V674 Q700,696 678,696 H82 Q60,696 60,674 V637 Q60,632 65,632 Z" fill="#F1ECF4"/>
+<text x="78" y="257" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Enable seeding</text>
+<text x="78" y="278" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Seeding is prohibited and more serious than streaming. Enable at your own ri…</text>
+<rect x="629" y="247" width="50" height="30" rx="15" fill="#E6E0E9" stroke="#79747E" stroke-width="2"/>
+<circle cx="644" cy="262" r="8" fill="#79747E"/>
+<line x1="30" y1="262" x2="60" y2="262" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="262" r="4" fill="#E8710A"/>
+<circle cx="30" cy="262" r="13" fill="#E8710A"/>
+<text x="30" y="267" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="78" y="324" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Hide torrent stats</text>
+<text x="78" y="345" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Hide buffer, seeds, peers and download speed during loading and playback</text>
+<rect x="629" y="314" width="50" height="30" rx="15" fill="#E6E0E9" stroke="#79747E" stroke-width="2"/>
+<circle cx="644" cy="329" r="8" fill="#79747E"/>
+<line x1="30" y1="329" x2="60" y2="329" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="329" r="4" fill="#E8710A"/>
+<circle cx="30" cy="329" r="13" fill="#E8710A"/>
+<text x="30" y="334" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="78" y="391" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Prefetch torrent info</text>
+<text x="78" y="412" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Fetch the file list of the top torrent results while you browse sources</text>
+<rect x="628" y="380" width="52" height="32" rx="16" fill="#6750A4" />
+<circle cx="664" cy="396" r="12" fill="#FFFFFF"/>
+<path d="M658,396 L662,400 L670,392" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="396" x2="60" y2="396" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="396" r="4" fill="#E8710A"/>
+<circle cx="30" cy="396" r="13" fill="#E8710A"/>
+<text x="30" y="401" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="78" y="458" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">External torrent server</text>
+<text x="78" y="479" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Not set. Torrents play through Provenio's own engine.</text>
+<path d="M672,457 L678,463 L672,469" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="463" x2="60" y2="463" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="463" r="4" fill="#E8710A"/>
+<circle cx="30" cy="463" r="13" fill="#E8710A"/>
+<text x="30" y="468" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="78" y="525" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent profile</text>
+<text x="78" y="546" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Balanced</text>
+<path d="M672,524 L678,530 L672,536" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="530" x2="60" y2="530" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="530" r="4" fill="#E8710A"/>
+<circle cx="30" cy="530" r="13" fill="#E8710A"/>
+<text x="30" y="535" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="78" y="592" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent cache size</text>
+<text x="78" y="613" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">5 GB. The torrent that is playing can use more until it stops.</text>
+<path d="M672,591 L678,597 L672,603" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="597" x2="60" y2="597" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="597" r="4" fill="#E8710A"/>
+<circle cx="30" cy="597" r="13" fill="#E8710A"/>
+<text x="30" y="602" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="78" y="659" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Torrent details refresh</text>
+<text x="78" y="680" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">1 second</text>
+<path d="M672,658 L678,664 L672,670" fill="none" stroke="#49454F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="664" x2="60" y2="664" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="664" r="4" fill="#E8710A"/>
+<circle cx="30" cy="664" r="13" fill="#E8710A"/>
+<text x="30" y="669" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+</svg>

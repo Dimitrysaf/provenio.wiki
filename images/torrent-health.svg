@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="362" viewBox="0 0 760 362" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="362" rx="28" fill="#FDF8FD"/>
+<rect x="60" y="30" width="640" height="66" rx="22" fill="#2E7D32" fill-opacity="0.12"/>
+<circle cx="90" cy="63" r="14" fill="none"/>
+<circle cx="90" cy="63" r="9" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M86,63 L89,66 L95,59" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="58" font-size="15" font-weight="600" fill="#2E7D32" text-anchor="start">Connection stable</text>
+<text x="118" y="80" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Downloading fast enough to keep up with playback.</text>
+<line x1="30" y1="63" x2="60" y2="63" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="63" r="4" fill="#E8710A"/>
+<circle cx="30" cy="63" r="13" fill="#E8710A"/>
+<text x="30" y="68" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="60" y="108" width="640" height="66" rx="22" fill="#6750A4" fill-opacity="0.12"/>
+<circle cx="90" cy="141" r="14" fill="none"/>
+<path d="M84,133 H96 M84,149 H96 M85,133 L95,149 M95,133 L85,149" fill="none" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="136" font-size="15" font-weight="600" fill="#6750A4" text-anchor="start">Getting torrent info</text>
+<text x="118" y="158" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Asking peers for the list of files in this torrent.</text>
+<line x1="30" y1="141" x2="60" y2="141" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="141" r="4" fill="#E8710A"/>
+<circle cx="30" cy="141" r="13" fill="#E8710A"/>
+<text x="30" y="146" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="60" y="186" width="640" height="66" rx="22" fill="#B26A00" fill-opacity="0.12"/>
+<circle cx="90" cy="219" r="14" fill="none"/>
+<circle cx="87" cy="215" r="3.5" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M81,226 Q87,218 93,226" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="216" r="2.8" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M95,221 Q99,221 100,225" fill="none" stroke="#B26A00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="214" font-size="15" font-weight="600" fill="#B26A00" text-anchor="start">Few seeders</text>
+<text x="118" y="236" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Few people share this torrent. Loading may be slow.</text>
+<line x1="30" y1="219" x2="60" y2="219" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="219" r="4" fill="#E8710A"/>
+<circle cx="30" cy="219" r="13" fill="#E8710A"/>
+<text x="30" y="224" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="60" y="264" width="640" height="66" rx="22" fill="#B3261E" fill-opacity="0.12"/>
+<circle cx="90" cy="297" r="14" fill="none"/>
+<circle cx="90" cy="293" r="4" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M83,305 Q90,298 97,305 M81,288 L99,306" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="292" font-size="15" font-weight="600" fill="#B3261E" text-anchor="start">No peers</text>
+<text x="118" y="314" font-size="13.5" font-weight="400" fill="#1D1B20" text-anchor="start">Couldn't connect to anyone sharing this torrent. It may be dead.</text>
+<line x1="30" y1="297" x2="60" y2="297" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="297" r="4" fill="#E8710A"/>
+<circle cx="30" cy="297" r="13" fill="#E8710A"/>
+<text x="30" y="302" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+</svg>

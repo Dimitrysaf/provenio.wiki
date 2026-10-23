@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="758" viewBox="0 0 760 758" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="758" rx="28" fill="#FDF8FD"/>
+<text x="68" y="40" font-size="14" font-weight="600" fill="#6750A4" text-anchor="start">Transfer</text>
+<path d="M82,56 H678 Q700,56 700,78 V115 Q700,120 695,120 H65 Q60,120 60,115 V78 Q60,56 82,56 Z" fill="#F1ECF4"/>
+<path d="M65,123 H695 Q700,123 700,128 V182 Q700,187 695,187 H65 Q60,187 60,182 V128 Q60,123 65,123 Z" fill="#F1ECF4"/>
+<path d="M65,190 H695 Q700,190 700,195 V249 Q700,254 695,254 H65 Q60,254 60,249 V195 Q60,190 65,190 Z" fill="#F1ECF4"/>
+<path d="M65,257 H695 Q700,257 700,262 V304 Q700,309 695,309 H65 Q60,309 60,304 V262 Q60,257 65,257 Z" fill="#F1ECF4"/>
+<path d="M65,312 H695 Q700,312 700,317 V359 Q700,364 695,364 H65 Q60,364 60,359 V317 Q60,312 65,312 Z" fill="#F1ECF4"/>
+<path d="M65,367 H695 Q700,367 700,372 V409 Q700,431 678,431 H82 Q60,431 60,409 V372 Q60,367 65,367 Z" fill="#F1ECF4"/>
+<text x="78" y="83" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Progress</text>
+<text x="78" y="104" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">1.62 GB of 3.94 GB</text>
+<text x="682" y="93.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">41.2%</text>
+<line x1="30" y1="88.0" x2="60" y2="88.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="88.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="88.0" r="13" fill="#E8710A"/>
+<text x="30" y="93.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="78" y="150" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Downloaded</text>
+<text x="78" y="171" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">1.62 GB this session · 2.10 GB in total</text>
+<text x="682" y="160.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">4.8 MB/s</text>
+<line x1="30" y1="155.0" x2="60" y2="155.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="155.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="155.0" r="13" fill="#E8710A"/>
+<text x="30" y="160.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="78" y="217" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Uploaded</text>
+<text x="78" y="238" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">48 MB this session · 96 MB in total</text>
+<text x="682" y="227.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">310 KB/s</text>
+<line x1="30" y1="222.0" x2="60" y2="222.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="222.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="222.0" r="13" fill="#E8710A"/>
+<text x="30" y="227.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="78" y="288.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Time left</text>
+<text x="682" y="288.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">8m 03s</text>
+<line x1="30" y1="283.0" x2="60" y2="283.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="283.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="283.0" r="13" fill="#E8710A"/>
+<text x="30" y="288.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="78" y="343.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Share ratio</text>
+<text x="682" y="343.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">0.05</text>
+<line x1="30" y1="338.0" x2="60" y2="338.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="338.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="338.0" r="13" fill="#E8710A"/>
+<text x="30" y="343.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="78" y="394" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Wasted</text>
+<text x="78" y="415" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">1.2 MB redundant · 256 KB failed hash checks</text>
+<text x="682" y="404.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">1.5 MB</text>
+<line x1="30" y1="399.0" x2="60" y2="399.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="399.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="399.0" r="13" fill="#E8710A"/>
+<text x="30" y="404.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="68" y="468" font-size="14" font-weight="600" fill="#6750A4" text-anchor="start">Swarm</text>
+<path d="M82,484 H678 Q700,484 700,506 V531 Q700,536 695,536 H65 Q60,536 60,531 V506 Q60,484 82,484 Z" fill="#F1ECF4"/>
+<path d="M65,539 H695 Q700,539 700,544 V586 Q700,591 695,591 H65 Q60,591 60,586 V544 Q60,539 65,539 Z" fill="#F1ECF4"/>
+<path d="M65,594 H695 Q700,594 700,599 V641 Q700,646 695,646 H65 Q60,646 60,641 V599 Q60,594 65,594 Z" fill="#F1ECF4"/>
+<path d="M65,649 H695 Q700,649 700,654 V679 Q700,701 678,701 H82 Q60,701 60,679 V654 Q60,649 65,649 Z" fill="#F1ECF4"/>
+<text x="78" y="515.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Connected</text>
+<text x="682" y="515.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">6 seeds · 12 peers</text>
+<line x1="30" y1="510.0" x2="60" y2="510.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="510.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="510.0" r="13" fill="#E8710A"/>
+<text x="30" y="515.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="78" y="570.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">In the swarm</text>
+<text x="682" y="570.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">184 seeds · 40 leechers</text>
+<line x1="30" y1="565.0" x2="60" y2="565.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="565.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="565.0" r="13" fill="#E8710A"/>
+<text x="30" y="570.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="78" y="625.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Known to the engine</text>
+<text x="682" y="625.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">120 seeds · 75 peers</text>
+<line x1="30" y1="620.0" x2="60" y2="620.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="620.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="620.0" r="13" fill="#E8710A"/>
+<text x="30" y="625.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+<text x="78" y="680.0" font-size="15" font-weight="400" fill="#1D1B20" text-anchor="start">Availability</text>
+<text x="682" y="680.0" font-size="14" font-weight="600" fill="#6750A4" text-anchor="end">14.3 copies</text>
+<line x1="30" y1="675.0" x2="60" y2="675.0" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="675.0" r="4" fill="#E8710A"/>
+<circle cx="30" cy="675.0" r="13" fill="#E8710A"/>
+<text x="30" y="680.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
+</svg>
