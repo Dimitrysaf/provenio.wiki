@@ -12,7 +12,7 @@
 <rect x="260" y="70" width="440" height="74" rx="20" fill="#F1ECF4" />
 <rect x="280.0" y="80" width="70.96000000000001" height="26" rx="13" fill="#FFD8E4" />
 <text x="315.48" y="98" font-size="13" font-weight="600" fill="#31111D" text-anchor="middle">Torrent</text>
-<text x="390" y="99" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">infoHash + file number</text>
+<text x="390" y="99" font-size="12.5" font-family="ui-monospace, 'Roboto Mono', Menlo, Consolas, monospace" fill="#6750A4">infoHash (magnet) + file</text>
 <text x="280" y="128" font-size="12.5" font-weight="400" fill="#49454F" text-anchor="start">Played by downloading pieces from other people (P2P).</text>
 <line x1="176" y1="235" x2="245.1" y2="202.3" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
 <path d="M250,200 L244.3,207.0 L241.0,199.9 Z" fill="#49454F"/>

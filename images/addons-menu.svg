@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="760" height="500" rx="28" fill="#FDF8FD"/>
 <path d="M62,40 H698 Q720,40 720,62 V122 Q720,144 698,144 H62 Q40,144 40,122 V62 Q40,40 62,40 Z" fill="#F1ECF4"/>
-<rect x="60" y="60" width="64" height="64" rx="19.84" fill="#7D5260" />
-<text x="92.0" y="102.88" font-size="29.44" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text>
-<text x="140" y="98" font-size="17" font-weight="500" fill="#1D1B20" text-anchor="start">Torrentio</text>
+<rect x="60" y="60" width="64" height="64" rx="20" fill="#E6E0E9" />
+<g transform="translate(75.0,75.0) scale(1.4166666666666667)" fill="#49454F"><path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7s2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z"/></g>
+<text x="140" y="98" font-size="17" font-weight="500" fill="#1D1B20" text-anchor="start">Example addon</text>
 <rect x="610" y="76" width="52" height="32" rx="16" fill="#6750A4" />
 <circle cx="646" cy="92" r="12" fill="#FFFFFF"/>
 <circle cx="692" cy="92" r="20" fill="#E6E0E9"/>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="440" rx="28" fill="#FDF8FD"/>
+<circle cx="110" cy="170" r="50" fill="#EADDFF"/>
+<rect x="95.7" y="146.0" width="28.6" height="44.0" rx="6.6000000000000005" fill="#FFFFFF" stroke="#21005D" stroke-width="2"/>
+<line x1="104.5" y1="183.4" x2="115.5" y2="183.4" stroke="#21005D" stroke-width="2" stroke-linecap="round"/>
+<text x="110" y="242" font-size="14" font-weight="700" fill="#1D1B20" text-anchor="middle">The app</text>
+<rect x="346" y="144" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<circle cx="404" cy="151" r="2.5" fill="#6750A4"/>
+<rect x="346" y="162" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<circle cx="404" cy="169" r="2.5" fill="#6750A4"/>
+<rect x="346" y="180" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<circle cx="404" cy="187" r="2.5" fill="#6750A4"/>
+<text x="380" y="216" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Aggregator</text>
+<line x1="170" y1="160" x2="324.6" y2="160.0" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M330,160 L321.9,163.9 L321.9,156.1 Z" fill="#49454F"/>
+<rect x="203.04" y="122" width="93.92" height="26" rx="13" fill="#E6E0E9" />
+<text x="250.0" y="140" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">one request</text>
+<rect x="616" y="44" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="51" r="2.5" fill="#625B71"/>
+<rect x="616" y="62" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="69" r="2.5" fill="#625B71"/>
+<rect x="616" y="80" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="87" r="2.5" fill="#625B71"/>
+<text x="650" y="116" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Addon A</text>
+<line x1="428" y1="160" x2="597.3" y2="62.7" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M602,60 L596.9,67.4 L593.0,60.6 Z" fill="#49454F"/>
+<rect x="616" y="174" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="181" r="2.5" fill="#625B71"/>
+<rect x="616" y="192" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="199" r="2.5" fill="#625B71"/>
+<rect x="616" y="210" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="217" r="2.5" fill="#625B71"/>
+<text x="650" y="246" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Addon B</text>
+<line x1="428" y1="160" x2="596.7" y2="189.1" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M602,190 L593.3,192.5 L594.7,184.8 Z" fill="#49454F"/>
+<rect x="616" y="304" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="311" r="2.5" fill="#625B71"/>
+<rect x="616" y="322" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="329" r="2.5" fill="#625B71"/>
+<rect x="616" y="340" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#625B71" stroke-width="2"/>
+<circle cx="674" cy="347" r="2.5" fill="#625B71"/>
+<text x="650" y="376" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Addon C</text>
+<line x1="428" y1="160" x2="598.0" y2="316.3" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M602,320 L593.4,317.4 L598.7,311.6 Z" fill="#49454F"/>
+<text x="545" y="240" font-size="12.5" font-weight="500" fill="#49454F" text-anchor="middle">asks each</text>
+<rect x="40" y="290" width="380" height="130" rx="20" fill="#F1ECF4" />
+<text x="60" y="316" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="start">One combined, sorted list</text>
+<rect x="60" y="334" width="12" height="12" rx="3" fill="#E8DEF8" />
+<rect x="82" y="336" width="240" height="8" rx="4" fill="#DDD6E1" />
+<rect x="60" y="354" width="12" height="12" rx="3" fill="#FFD8E4" />
+<rect x="82" y="356" width="210" height="8" rx="4" fill="#DDD6E1" />
+<rect x="60" y="374" width="12" height="12" rx="3" fill="#DCEBDD" />
+<rect x="82" y="376" width="180" height="8" rx="4" fill="#DDD6E1" />
+<rect x="60" y="394" width="12" height="12" rx="3" fill="#E8DEF8" />
+<rect x="82" y="396" width="150" height="8" rx="4" fill="#DDD6E1" />
+<line x1="370" y1="234" x2="378.9" y2="278.7" stroke="#49454F" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M380,284 L374.6,276.8 L382.2,275.3 Z" fill="#49454F"/>
+</svg>

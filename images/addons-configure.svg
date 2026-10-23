@@ -14,21 +14,21 @@
 <rect x="270" y="60" width="220" height="34" rx="18" fill="#E6E0E9" />
 <rect x="270" y="76" width="220" height="18" rx="0" fill="#E6E0E9" />
 <text x="284" y="82" font-size="11" font-weight="400" fill="#49454F" text-anchor="start">addon.example/configure</text>
-<text x="286" y="120" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Providers</text>
-<text x="286" y="136" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">YTS, EZTV, 1337x</text>
-<text x="286" y="158" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Quality</text>
-<text x="286" y="174" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">Exclude 480p</text>
-<text x="286" y="196" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">Debrid</text>
-<text x="286" y="212" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">Real-Debrid</text>
-<text x="286" y="234" font-size="11.5" font-weight="400" fill="#49454F" text-anchor="start">API key</text>
-<text x="286" y="250" font-size="13" font-weight="500" fill="#1D1B20" text-anchor="start">••••••••</text>
+<rect x="286" y="110" width="70" height="7" rx="3.5" fill="#DDD6E1" />
+<rect x="286" y="122" width="188" height="18" rx="6" fill="#F1ECF4" />
+<rect x="286" y="148" width="100" height="7" rx="3.5" fill="#DDD6E1" />
+<rect x="286" y="160" width="188" height="18" rx="6" fill="#F1ECF4" />
+<rect x="286" y="186" width="70" height="7" rx="3.5" fill="#DDD6E1" />
+<rect x="286" y="198" width="188" height="18" rx="6" fill="#F1ECF4" />
+<rect x="286" y="224" width="100" height="7" rx="3.5" fill="#DDD6E1" />
+<rect x="286" y="236" width="188" height="18" rx="6" fill="#F1ECF4" />
 <rect x="320" y="272" width="120" height="28" rx="14" fill="#6750A4" />
 <text x="380" y="291" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">Install</text>
 <circle cx="380" cy="40" r="13" fill="#E8710A"/>
 <text x="380" y="45" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
 <rect x="510" y="60" width="220" height="250" rx="24" fill="#ECE6F0" />
 <text x="530" y="104" font-size="16" font-weight="500" fill="#1D1B20" text-anchor="start">Addon Installed</text>
-<text x="530" y="138" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Torrentio RD was</text>
+<text x="530" y="138" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Example addon was</text>
 <text x="530" y="158" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">validated and added</text>
 <text x="530" y="178" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">successfully.</text>
 <text x="690" y="280" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">Done</text>
