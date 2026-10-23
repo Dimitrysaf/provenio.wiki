@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="490" rx="28" fill="#FDF8FD"/>
+<line x1="88" y1="70" x2="88" y2="422" stroke="#CAC4D0" stroke-width="3"/>
+<circle cx="88" cy="70" r="26" fill="#E8DEF8" stroke="#FDF8FD" stroke-width="4"/>
+<text x="88" y="77" font-size="19" font-weight="700" fill="#1D192B" text-anchor="middle">1</text>
+<rect x="130" y="40" width="570" height="62" rx="20" fill="#F1ECF4" />
+<text x="152" y="66" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Someone creates the torrent</text>
+<text x="152" y="87" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Their client cuts the files into pieces, fingerprints each one, and writes the .torrent.</text>
+<circle cx="88" cy="158" r="26" fill="#FFD8E4" stroke="#FDF8FD" stroke-width="4"/>
+<text x="88" y="165" font-size="19" font-weight="700" fill="#31111D" text-anchor="middle">2</text>
+<rect x="130" y="128" width="570" height="62" rx="20" fill="#F1ECF4" />
+<text x="152" y="154" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">The link is published</text>
+<text x="152" y="175" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">The magnet link or .torrent file goes on a website, a forum or an addon.</text>
+<circle cx="88" cy="246" r="26" fill="#EADDFF" stroke="#FDF8FD" stroke-width="4"/>
+<text x="88" y="253" font-size="19" font-weight="700" fill="#21005D" text-anchor="middle">3</text>
+<rect x="130" y="216" width="570" height="62" rx="20" fill="#F1ECF4" />
+<text x="152" y="242" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Clients find each other</text>
+<text x="152" y="263" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Each one asks trackers and the DHT who shares this info hash.</text>
+<circle cx="88" cy="334" r="26" fill="#EADDFF" stroke="#FDF8FD" stroke-width="4"/>
+<text x="88" y="341" font-size="19" font-weight="700" fill="#21005D" text-anchor="middle">4</text>
+<rect x="130" y="304" width="570" height="62" rx="20" fill="#F1ECF4" />
+<text x="152" y="330" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Pieces are traded</text>
+<text x="152" y="351" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Everyone downloads missing pieces from many others and uploads the ones they have.</text>
+<circle cx="88" cy="422" r="26" fill="#DCEBDD" stroke="#FDF8FD" stroke-width="4"/>
+<text x="88" y="429" font-size="19" font-weight="700" fill="#2E7D32" text-anchor="middle">5</text>
+<rect x="130" y="392" width="570" height="62" rx="20" fill="#F1ECF4" />
+<text x="152" y="418" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Finished downloaders become seeds</text>
+<text x="152" y="439" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">With every piece checked, they can keep sharing, so the torrent stays alive.</text>
+</svg>

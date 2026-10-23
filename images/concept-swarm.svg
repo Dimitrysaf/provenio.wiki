@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="500" rx="28" fill="#FDF8FD"/>
+<circle cx="150" cy="100" r="30" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<rect x="139.6" y="84.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<line x1="146.0" y1="111.2" x2="154.0" y2="111.2" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+<rect x="122.0" y="138" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="122.0" y="138" width="56.0" height="8" rx="4" fill="#2E7D32" />
+<text x="150" y="164" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Seed</text>
+<circle cx="610" cy="100" r="30" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<rect x="599.6" y="84.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<line x1="606.0" y1="111.2" x2="614.0" y2="111.2" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+<rect x="582.0" y="138" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="582.0" y="138" width="56.0" height="8" rx="4" fill="#2E7D32" />
+<text x="610" y="164" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Seed</text>
+<circle cx="120" cy="330" r="30" fill="#FFFFFF" stroke="#6750A4" stroke-width="3"/>
+<rect x="109.6" y="314.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<line x1="116.0" y1="341.2" x2="124.0" y2="341.2" stroke="#6750A4" stroke-width="2" stroke-linecap="round"/>
+<rect x="92.0" y="368" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="92.0" y="368" width="30.800000000000004" height="8" rx="4" fill="#6750A4" />
+<text x="120" y="394" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Peer</text>
+<circle cx="640" cy="330" r="30" fill="#FFFFFF" stroke="#6750A4" stroke-width="3"/>
+<rect x="629.6" y="314.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<line x1="636.0" y1="341.2" x2="644.0" y2="341.2" stroke="#6750A4" stroke-width="2" stroke-linecap="round"/>
+<rect x="612.0" y="368" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="612.0" y="368" width="14.0" height="8" rx="4" fill="#6750A4" />
+<text x="640" y="394" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Peer</text>
+<circle cx="380" cy="410" r="30" fill="#FFFFFF" stroke="#6750A4" stroke-width="3"/>
+<rect x="369.6" y="394.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<line x1="376.0" y1="421.2" x2="384.0" y2="421.2" stroke="#6750A4" stroke-width="2" stroke-linecap="round"/>
+<rect x="352.0" y="448" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="352.0" y="448" width="44.800000000000004" height="8" rx="4" fill="#6750A4" />
+<text x="380" y="474" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Peer</text>
+<circle cx="380" cy="250" r="42" fill="#EADDFF"/>
+<rect x="367.0" y="228.0" width="26.0" height="40.0" rx="6.0" fill="#FFFFFF" stroke="#21005D" stroke-width="2"/>
+<line x1="375.0" y1="262.0" x2="385.0" y2="262.0" stroke="#21005D" stroke-width="2" stroke-linecap="round"/>
+<rect x="352" y="188" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="352" y="188" width="22.400000000000002" height="8" rx="4" fill="#21005D" />
+<text x="380" y="178" font-size="13.5" font-weight="700" fill="#1D1B20" text-anchor="middle">You</text>
+<line x1="183.5" y1="121.9" x2="333.6" y2="219.8" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M338.1,222.7 L329.2,221.6 L333.4,215.0 Z" fill="#2E7D32"/>
+<rect x="250.81194701580694" y="162.26866109726538" width="20" height="20" rx="5" fill="#2E7D32" />
+<line x1="576.5" y1="121.9" x2="426.4" y2="219.8" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M421.9,222.7 L426.6,215.0 L430.8,221.6 Z" fill="#2E7D32"/>
+<rect x="489.18805298419306" y="162.26866109726538" width="20" height="20" rx="5" fill="#2E7D32" />
+<line x1="158.2" y1="318.2" x2="327.0" y2="266.3" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M332.2,264.7 L325.6,270.8 L323.3,263.3 Z" fill="#6750A4"/>
+<rect x="235.22110495639026" y="281.4704292441876" width="20" height="20" rx="5" fill="#6750A4" />
+<line x1="601.8" y1="318.2" x2="433.0" y2="266.3" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M427.8,264.7 L436.7,263.3 L434.4,270.8 Z" fill="#6750A4"/>
+<rect x="504.77889504360974" y="281.4704292441876" width="20" height="20" rx="5" fill="#6750A4" />
+<line x1="380.0" y1="370.0" x2="380.0" y2="305.4" stroke="#6750A4" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M380.0,300.0 L383.9,308.1 L376.1,308.1 Z" fill="#6750A4"/>
+<rect x="370.0" y="325.0" width="20" height="20" rx="5" fill="#6750A4" />
+<line x1="160" y1="316" x2="339.1" y2="397.8" stroke="#6750A4" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M344,400 L335.0,400.2 L338.3,393.1 Z" fill="#6750A4"/>
+<line x1="410" y1="286" x2="594.7" y2="328.8" stroke="#7D5260" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M600,330 L591.2,332.0 L593.0,324.4 Z" fill="#7D5260"/>
+<text x="432" y="352" font-size="12" font-weight="600" fill="#7D5260" text-anchor="start">you upload what you have</text>
+<line x1="60" y1="100" x2="116" y2="100" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="116" cy="100" r="4" fill="#E8710A"/>
+<circle cx="60" cy="100" r="13" fill="#E8710A"/>
+<text x="60" y="105" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="50" y1="330" x2="86" y2="330" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="86" cy="330" r="4" fill="#E8710A"/>
+<circle cx="50" cy="330" r="13" fill="#E8710A"/>
+<text x="50" y="335" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="454" y1="180" x2="410" y2="220" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="410" cy="220" r="4" fill="#E8710A"/>
+<circle cx="454" cy="180" r="13" fill="#E8710A"/>
+<text x="454" y="185" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="250" y1="404" x2="250" y2="360" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="250" cy="360" r="4" fill="#E8710A"/>
+<circle cx="250" cy="404" r="13" fill="#E8710A"/>
+<text x="250" y="409" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+</svg>

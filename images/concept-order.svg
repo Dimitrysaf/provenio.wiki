@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="330" rx="28" fill="#FDF8FD"/>
+<text x="60" y="50" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Rarest first: what most clients do</text>
+<rect x="60.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="83.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="106.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="129.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="152.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="175.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="198.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="221.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="244.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="267.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="290.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="313.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="336.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="359.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="382.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="405.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="428.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="451.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="474.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="497.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="520.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="543.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="566.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="589.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="612.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="635.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="658.0" y="66" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="681.0" y="66" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<text x="60" y="120" font-size="13" font-weight="500" fill="#49454F" text-anchor="start">Keeps rare pieces alive in the swarm. The file is usable when it's complete.</text>
+<text x="60" y="180" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Sequential: what streaming clients do</text>
+<rect x="60.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="83.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="106.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="129.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="152.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="175.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="198.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="221.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="244.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="267.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="290.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="313.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="336.0" y="196" width="19.0" height="30" rx="6" fill="#6750A4" />
+<rect x="359.0" y="196" width="19.0" height="30" rx="6" fill="#625B71" />
+<rect x="382.0" y="196" width="19.0" height="30" rx="6" fill="#625B71" />
+<rect x="405.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="428.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="451.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="474.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="497.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="520.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="543.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="566.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="589.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="612.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="635.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="658.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<rect x="681.0" y="196" width="19.0" height="30" rx="6" fill="#E6E0E9" />
+<line x1="253.5" y1="188" x2="253.5" y2="234" stroke="#1D1B20" stroke-width="3" stroke-linecap="round"/>
+<text x="253.5" y="252" font-size="12" font-weight="600" fill="#1D1B20" text-anchor="middle">playing</text>
+<path d="M253.5,272 H359.0" stroke="#6750A4" stroke-width="2.4" marker-end=""/>
+<text x="306.25" y="292" font-size="12.5" font-weight="600" fill="#6750A4" text-anchor="middle">ready ahead</text>
+<text x="700" y="292" font-size="13" font-weight="500" fill="#49454F" text-anchor="end">Plays while it downloads.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="330" rx="28" fill="#FDF8FD"/>
+<rect x="60" y="50" width="640" height="56" rx="28" fill="#F1ECF4" />
+<rect x="78" y="64" width="72.0" height="28" rx="8" fill="#E6E0E9" />
+<text x="114.0" y="83" font-size="12.5" font-weight="600" fill="#49454F" text-anchor="middle">magnet:?</text>
+<circle cx="114.0" cy="38" r="13" fill="#E8710A"/>
+<text x="114.0" y="43" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="154.0" y="64" width="191.0" height="28" rx="8" fill="#EADDFF" />
+<text x="249.5" y="83" font-size="12.5" font-weight="600" fill="#21005D" text-anchor="middle">xt=urn:btih:dd8255ec…6d1c</text>
+<circle cx="249.5" cy="38" r="13" fill="#E8710A"/>
+<text x="249.5" y="43" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="349.0" y="64" width="142.0" height="28" rx="8" fill="#E8DEF8" />
+<text x="420.0" y="83" font-size="12.5" font-weight="600" fill="#1D192B" text-anchor="middle">&amp;dn=Big.Buck.Bunny</text>
+<circle cx="420.0" cy="38" r="13" fill="#E8710A"/>
+<text x="420.0" y="43" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="495.0" y="64" width="163.0" height="28" rx="8" fill="#FFD8E4" />
+<text x="576.5" y="83" font-size="12.5" font-weight="600" fill="#31111D" text-anchor="middle">&amp;tr=udp://tracker.org</text>
+<circle cx="576.5" cy="38" r="13" fill="#E8710A"/>
+<text x="576.5" y="43" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="74" cy="156" r="13" fill="#E8710A"/>
+<text x="74" y="161" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="100" y="161" font-size="14" font-weight="400" fill="#1D1B20" text-anchor="start">Says this is a magnet link.</text>
+<circle cx="74" cy="196" r="13" fill="#E8710A"/>
+<text x="74" y="201" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="100" y="201" font-size="14" font-weight="400" fill="#1D1B20" text-anchor="start">Info hash: which torrent this is. The only part that's required.</text>
+<circle cx="74" cy="236" r="13" fill="#E8710A"/>
+<text x="74" y="241" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="100" y="241" font-size="14" font-weight="400" fill="#1D1B20" text-anchor="start">Display name, shown until the torrent's real name arrives.</text>
+<circle cx="74" cy="276" r="13" fill="#E8710A"/>
+<text x="74" y="281" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="100" y="281" font-size="14" font-weight="400" fill="#1D1B20" text-anchor="start">A tracker to ask first. A link can list several.</text>
+</svg>

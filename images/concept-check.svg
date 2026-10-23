@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="300" rx="28" fill="#FDF8FD"/>
+<text x="60" y="50" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Every piece is checked as it arrives</text>
+<rect x="60" y="76" width="54" height="54" rx="10" fill="#6750A4" />
+<text x="87" y="109" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">57</text>
+<line x1="124" y1="103" x2="178.6" y2="103.0" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M184,103 L175.9,106.9 L175.9,99.1 Z" fill="#49454F"/>
+<rect x="192.88" y="89" width="134.24" height="26" rx="13" fill="#E6E0E9" />
+<text x="260" y="107" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">fingerprint a3f9…</text>
+<text x="350" y="108" font-size="24" font-weight="700" fill="#2E7D32" text-anchor="middle">=</text>
+<rect x="372.96" y="89" width="114.08000000000001" height="26" rx="13" fill="#E6E0E9" />
+<text x="430" y="107" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">expected a3f9…</text>
+<line x1="502" y1="103" x2="546.6" y2="103.0" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552,103 L543.9,106.9 L543.9,99.1 Z" fill="#49454F"/>
+<circle cx="580" cy="103" r="20" fill="#2E7D321F"/>
+<circle cx="580" cy="103" r="9" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M576,103 L579,106 L585,99" fill="none" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="108" font-size="14" font-weight="700" fill="#2E7D32" text-anchor="start">Kept</text>
+<rect x="60" y="176" width="54" height="54" rx="10" fill="#6750A4" />
+<text x="87" y="209" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">57</text>
+<line x1="124" y1="203" x2="178.6" y2="203.0" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M184,203 L175.9,206.9 L175.9,199.1 Z" fill="#49454F"/>
+<rect x="192.88" y="189" width="134.24" height="26" rx="13" fill="#E6E0E9" />
+<text x="260" y="207" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">fingerprint 77d0…</text>
+<text x="350" y="208" font-size="24" font-weight="700" fill="#B3261E" text-anchor="middle">≠</text>
+<rect x="372.96" y="189" width="114.08000000000001" height="26" rx="13" fill="#E6E0E9" />
+<text x="430" y="207" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">expected a3f9…</text>
+<line x1="502" y1="203" x2="546.6" y2="203.0" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552,203 L543.9,206.9 L543.9,199.1 Z" fill="#49454F"/>
+<circle cx="580" cy="203" r="20" fill="#F9DEDC"/>
+<circle cx="580" cy="203" r="9" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M580,198 V204 M580,208 V208.5" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="201" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start">Thrown away,</text>
+<text x="610" y="219" font-size="13" font-weight="700" fill="#B3261E" text-anchor="start">fetched again</text>
+<text x="60" y="272" font-size="13" font-weight="500" fill="#49454F" text-anchor="start">Broken or fake data never gets into the file; the piece is simply downloaded again.</text>
+</svg>

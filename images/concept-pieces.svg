@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="480" rx="28" fill="#FDF8FD"/>
+<rect x="60" y="40" width="150" height="96" rx="18" fill="#E8DEF8" />
+<rect x="72" y="50" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="72" y="116" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="99" y="50" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="99" y="116" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="126" y="50" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="126" y="116" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="153" y="50" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="153" y="116" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="180" y="50" width="17" height="10" rx="2" fill="#FDF8FD" />
+<rect x="180" y="116" width="17" height="10" rx="2" fill="#FDF8FD" />
+<path d="M124,72 L152,88 L124,104 Z" fill="#1D192B"/>
+<text x="135" y="160" font-size="13.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Movie.mkv · 4 GB</text>
+<line x1="230" y1="88" x2="282.6" y2="88.0" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M288,88 L279.9,91.9 L279.9,84.1 Z" fill="#49454F"/>
+<text x="259" y="74" font-size="12" font-weight="500" fill="#49454F" text-anchor="middle">cut</text>
+<text x="500.0" y="56" font-size="13" font-weight="500" fill="#49454F" text-anchor="middle">1,024 pieces of 4 MB, numbered in order</text>
+<rect x="300.0" y="70" width="36.4" height="34" rx="6" fill="#7D5260" />
+<text x="318.2" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="340.4" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="358.59999999999997" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="380.8" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="399.0" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="421.2" y="70" width="36.4" height="34" rx="6" fill="#7D5260" />
+<text x="439.4" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="461.6" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="479.8" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect x="502.0" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="520.2" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">6</text>
+<rect x="542.4" y="70" width="36.4" height="34" rx="6" fill="#7D5260" />
+<text x="560.6" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">7</text>
+<rect x="582.8" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="601.0" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">8</text>
+<rect x="623.2" y="70" width="36.4" height="34" rx="6" fill="#6750A4" />
+<text x="641.4000000000001" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">9</text>
+<rect x="663.5999999999999" y="70" width="36.4" height="34" rx="6" fill="#7D5260" />
+<text x="681.8" y="92.0" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">10</text>
+<line x1="318.2" y1="106" x2="318.2" y2="170" stroke="#CAC4D0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="296.8" y="170" width="42.800000000000004" height="26" rx="13" fill="#E6E0E9" />
+<text x="318.2" y="188" font-size="11" font-weight="600" fill="#49454F" text-anchor="middle">a3f9…</text>
+<line x1="399.0" y1="106" x2="399.0" y2="170" stroke="#CAC4D0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="377.6" y="170" width="42.800000000000004" height="26" rx="13" fill="#E6E0E9" />
+<text x="399.0" y="188" font-size="11" font-weight="600" fill="#49454F" text-anchor="middle">e41b…</text>
+<line x1="479.8" y1="106" x2="479.8" y2="170" stroke="#CAC4D0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="458.40000000000003" y="170" width="42.800000000000004" height="26" rx="13" fill="#E6E0E9" />
+<text x="479.8" y="188" font-size="11" font-weight="600" fill="#49454F" text-anchor="middle">5b7e…</text>
+<line x1="560.6" y1="106" x2="560.6" y2="170" stroke="#CAC4D0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="539.2" y="170" width="42.800000000000004" height="26" rx="13" fill="#E6E0E9" />
+<text x="560.6" y="188" font-size="11" font-weight="600" fill="#49454F" text-anchor="middle">c08d…</text>
+<line x1="641.4" y1="106" x2="641.4" y2="170" stroke="#CAC4D0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="620.0000000000001" y="170" width="42.800000000000004" height="26" rx="13" fill="#E6E0E9" />
+<text x="641.4000000000001" y="188" font-size="11" font-weight="600" fill="#49454F" text-anchor="middle">1f2a…</text>
+<text x="500.0" y="222" font-size="12.5" font-weight="500" fill="#49454F" text-anchor="middle">a fingerprint for every piece</text>
+<line x1="30" y1="88" x2="60" y2="88" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="88" r="4" fill="#E8710A"/>
+<circle cx="30" cy="88" r="13" fill="#E8710A"/>
+<text x="30" y="93" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="730" y1="87" x2="702" y2="87" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="702" cy="87" r="4" fill="#E8710A"/>
+<circle cx="730" cy="87" r="13" fill="#E8710A"/>
+<text x="730" y="92" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="266" y1="184" x2="286" y2="184" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="286" cy="184" r="4" fill="#E8710A"/>
+<circle cx="266" cy="184" r="13" fill="#E8710A"/>
+<text x="266" y="189" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="380.0" y1="236" x2="380.0" y2="258.6" stroke="#49454F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M380.0,264 L376.1,255.9 L383.9,255.9 Z" fill="#49454F"/>
+<rect x="140" y="272" width="480" height="160" rx="22" fill="#F1ECF4" />
+<text x="170" y="304" font-size="16" font-weight="600" fill="#1D1B20" text-anchor="start">.torrent file  ·  magnet link</text>
+<text x="170" y="334" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Name</text>
+<text x="320" y="334" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">Movie.mkv</text>
+<text x="170" y="356" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Size</text>
+<text x="320" y="356" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">4 GB, in 1,024 pieces of 4 MB</text>
+<text x="170" y="378" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Piece fingerprints</text>
+<text x="320" y="378" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">a3f9… 07c2… e41b… …</text>
+<text x="170" y="400" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">Trackers</text>
+<text x="320" y="400" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">udp://tracker.example.org</text>
+<rect x="282.64" y="420" width="194.72000000000003" height="26" rx="13" fill="#EADDFF" />
+<text x="380.0" y="438" font-size="13" font-weight="600" fill="#21005D" text-anchor="middle">Info hash  dd8255ec…6d1c</text>
+<line x1="110" y1="304" x2="140" y2="304" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="140" cy="304" r="4" fill="#E8710A"/>
+<circle cx="110" cy="304" r="13" fill="#E8710A"/>
+<text x="110" y="309" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<line x1="540.0" y1="434" x2="484.0" y2="434" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="484.0" cy="434" r="4" fill="#E8710A"/>
+<circle cx="540.0" cy="434" r="13" fill="#E8710A"/>
+<text x="540.0" y="439" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+</svg>

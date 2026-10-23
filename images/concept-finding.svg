@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="530" rx="28" fill="#FDF8FD"/>
+<circle cx="380" cy="240" r="44" fill="#EADDFF"/>
+<rect x="367.0" y="218.0" width="26.0" height="40.0" rx="6.0" fill="#FFFFFF" stroke="#21005D" stroke-width="2"/>
+<line x1="375.0" y1="252.0" x2="385.0" y2="252.0" stroke="#21005D" stroke-width="2" stroke-linecap="round"/>
+<text x="380" y="184" font-size="13.5" font-weight="700" fill="#1D1B20" text-anchor="middle">You</text>
+<rect x="96" y="74" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#7D5260" stroke-width="2"/>
+<circle cx="154" cy="81" r="2.5" fill="#7D5260"/>
+<rect x="96" y="92" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#7D5260" stroke-width="2"/>
+<circle cx="154" cy="99" r="2.5" fill="#7D5260"/>
+<rect x="96" y="110" width="68" height="14" rx="4" fill="#FFFFFF" stroke="#7D5260" stroke-width="2"/>
+<circle cx="154" cy="117" r="2.5" fill="#7D5260"/>
+<text x="130" y="146" font-size="13" font-weight="600" fill="#1D1B20" text-anchor="middle">Tracker</text>
+<line x1="340" y1="214" x2="180.7" y2="120.7" stroke="#7D5260" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M176,118 L185.0,118.7 L181.0,125.5 Z" fill="#7D5260"/>
+<line x1="176" y1="136" x2="331.3" y2="227.3" stroke="#7D5260" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M336,230 L327.0,229.3 L331.0,222.5 Z" fill="#7D5260"/>
+<text x="190" y="90" font-size="12.5" font-weight="600" fill="#7D5260" text-anchor="start">“Who shares dd8255…?”</text>
+<text x="150" y="226" font-size="12.5" font-weight="600" fill="#7D5260" text-anchor="start">“These 50 peers do.”</text>
+<line x1="60" y1="100" x2="92" y2="100" stroke="#E8710A" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="92" cy="100" r="4" fill="#E8710A"/>
+<circle cx="60" cy="100" r="13" fill="#E8710A"/>
+<text x="60" y="105" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="600" y1="100" x2="650" y2="140" stroke="#CAC4D0" stroke-width="1.5"/>
+<line x1="650" y1="140" x2="690" y2="90" stroke="#CAC4D0" stroke-width="1.5"/>
+<line x1="650" y1="140" x2="700" y2="180" stroke="#CAC4D0" stroke-width="1.5"/>
+<line x1="560" y1="150" x2="600" y2="100" stroke="#CAC4D0" stroke-width="1.5"/>
+<line x1="560" y1="150" x2="620" y2="190" stroke="#CAC4D0" stroke-width="1.5"/>
+<line x1="620" y1="190" x2="650" y2="140" stroke="#CAC4D0" stroke-width="1.5"/>
+<circle cx="600" cy="100" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<circle cx="650" cy="140" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<circle cx="560" cy="150" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<circle cx="690" cy="90" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<circle cx="620" cy="190" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<circle cx="700" cy="180" r="9" fill="#FFFFFF" stroke="#625B71" stroke-width="2.5"/>
+<text x="588" y="56" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="start">DHT: no server needed</text>
+<circle cx="562" cy="51" r="13" fill="#E8710A"/>
+<text x="562" y="56" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="424" y1="222" x2="545.2" y2="156.6" stroke="#625B71" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M550,154 L544.7,161.3 L541.0,154.4 Z" fill="#625B71"/>
+<line x1="556" y1="172" x2="432.7" y2="239.4" stroke="#625B71" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M428,242 L433.2,234.7 L437.0,241.5 Z" fill="#625B71"/>
+<circle cx="170" cy="400" r="24" fill="#FFFFFF" stroke="#6750A4" stroke-width="3"/>
+<rect x="159.6" y="384.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<line x1="166.0" y1="411.2" x2="174.0" y2="411.2" stroke="#6750A4" stroke-width="2" stroke-linecap="round"/>
+<rect x="142.0" y="432" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="142.0" y="432" width="33.6" height="8" rx="4" fill="#6750A4" />
+<text x="170" y="458" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Peer</text>
+<circle cx="380" cy="400" r="24" fill="#FFFFFF" stroke="#6750A4" stroke-width="3"/>
+<rect x="369.6" y="384.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+<line x1="376.0" y1="411.2" x2="384.0" y2="411.2" stroke="#6750A4" stroke-width="2" stroke-linecap="round"/>
+<rect x="352.0" y="432" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="352.0" y="432" width="16.8" height="8" rx="4" fill="#6750A4" />
+<text x="380" y="458" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Peer</text>
+<circle cx="590" cy="400" r="24" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<rect x="579.6" y="384.0" width="20.8" height="32.0" rx="4.800000000000001" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<line x1="586.0" y1="411.2" x2="594.0" y2="411.2" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+<rect x="562.0" y="432" width="56" height="8" rx="4" fill="#E6E0E9" />
+<rect x="562.0" y="432" width="56.0" height="8" rx="4" fill="#2E7D32" />
+<text x="590" y="458" font-size="12.5" font-weight="600" fill="#1D1B20" text-anchor="middle">Seed</text>
+<line x1="350" y1="280" x2="194.7" y2="369.3" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M190,372 L195.1,364.6 L199.0,371.4 Z" fill="#49454F"/>
+<line x1="380" y1="290" x2="380.0" y2="364.6" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M380,370 L376.1,361.9 L383.9,361.9 Z" fill="#49454F"/>
+<line x1="410" y1="280" x2="565.3" y2="369.3" stroke="#49454F" stroke-width="2" stroke-linecap="round"/>
+<path d="M570,372 L561.0,371.4 L564.9,364.6 Z" fill="#49454F"/>
+<line x1="198" y1="400" x2="344.6" y2="400.0" stroke="#6750A4" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M350,400 L341.9,403.9 L341.9,396.1 Z" fill="#6750A4"/>
+<text x="206" y="506" font-size="12.5" font-weight="600" fill="#6750A4" text-anchor="start">PEX: “I also know these peers”</text>
+<circle cx="184" cy="501" r="13" fill="#E8710A"/>
+<text x="184" y="506" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</svg>
