@@ -36,8 +36,6 @@ You need at least one addon for **details** (titles, posters, episodes), or Home
 7. **The number on Catalogs** is how many lists the addon adds.
 8. **What it covers:** Movies, Series, Channels or TV. The number is how many of its lists are of that kind.
 
-The tags are grey while the addon is off.
-
 ## How to manage addons
 
 Tap **⋮** on an addon, or right-click it.
@@ -45,60 +43,64 @@ Tap **⋮** on an addon, or right-click it.
 ![addons-menu](images/addons-menu.png)
 
 1. **Move up.**
-2. **Move down.** You can also long-press an addon and drag it. The order matters: when more than one addon has details for a title, the one higher up is used, and Home, Discover and Sources follow the same order.
+2. **Move down.** 
+> [!TIP]
+> You can also long-press an addon and drag it. The order matters: when more than one addon has details for a title, the one higher up is used, and Home, Discover and Sources follow the same order.
 3. **Configure.** Opens the addon's settings in your browser. Only shown for addons that have settings.
-4. **Copy URL.** Copies the addon's link, to install it somewhere else.
-5. **Reload manifest.** Reads the addon again. Use it after the addon updates, or when it shows an error.
-6. **Delete addon.** Removes it, after asking.
+4. **Copy URL.** Copies the addon's link.
+5. **Reload manifest.** Reads the addon again. 
+6. **Delete addon.** Removes it.
 
 ### Configuring an addon
 
 ![addons-configure](images/addons-configure.png)
 
 1. Tap **Configure**, then **Yes**.
-2. The addon's settings open in your browser. Choose them and tap **Install**.
+2. The addon's settings open in your browser. Finish the configuration and tap **Install**.
 3. Provenio adds the addon with your settings.
 
 The configured addon is added as a new one, at the end of your list. Delete the old one.
 
 > [!CAUTION]
-> Your settings are saved inside the addon's link, and can include an account key. Anyone with the link can use them. Don't share it publicly.
+> Your settings are saved inside the addon's link, and can include an account key. Anyone with the link can use them. **Do NOT** share it publicly.
 
 ## The Sources sheet
 
-Press **Play** and the Sources sheet opens with everything your addons found. Each source's text comes from the addon that found it, so it's drawn as grey lines here.
+Press **Play** and the Sources sheet opens with everything your addons found. Each source's text comes from the addon that found it.
 
 ![sources-sheet](images/sources-sheet.png)
 
 1. **What will play.** The title, or the episode.
 2. **Refresh streams.** Asks every addon again.
-3. **Close.**
+3. **Close.** Of course closes the sheet. 
+> [!NOTE]
+> The sources are saved for about 10 minutes through the app. If you accidentally close the sheet, you don't have to wait for the addon to respond.
 4. **Search streams.** Shows only the sources whose text matches what you type.
 5. **Filter and sort.** See [Filter and sort](#filter-and-sort).
-6. **An addon's section.** Tap it to fold its sources away, or open them again. Sections follow the order of your addons.
+6. **An addon's section.** Tap it to fold its sources away, or open them again.
 7. **How many sources** the addon found.
-8. **The source playing now.**
-9. **A source.** Tap it to play.
+8. **The source playing now.** While watching the sources sheet will tell you which source you are watching.
+9. **A source.** Tap it to play. An addon can show you relevant info.
 10. **Still searching.** The addon hasn't answered yet. Its sources appear as they arrive.
 11. **Where it came from.** When one addon collects sources from others, each source says which one.
-12. **Badges.** Small images the addon adds. Turn them off in **Settings → Streams**.
+12. **Badges.** Small images the addon adds.
 13. **Opens elsewhere.** This source opens in another app or website, not in the player.
-14. **A folded section.** Sections of sources that only open elsewhere start folded. Hide them all in **Settings → Streams**.
-
-A greyed-out source can't be played here.
+14. **A hidden section.** Sections of sources that only open elsewhere start folded.
+> [!NOTE]
+> A greyed-out source can't be played here.
 
 ### Filter and sort
 
 ![sources-filter](images/sources-filter.png)
 
 1. **Search.** Plain text, or a regular expression: `2160p|4k` finds either.
-2. **Filter and sort.** Purple while something is chosen.
+2. **Filter and sort.** Open the menu to filters.
 3. **Size.** Largest or smallest first.
 4. **Seeds.** Most or fewest first.
 5. **All qualities.** Shows every quality.
 6. **A quality.** Shows only the checked ones.
-
-Size, seeds and quality are read from each source's text, so an option only appears when a source states it. Sorting reorders the sources inside each section. Your choice is kept for the next title.
+> [NOTE]
+> Size, seeds and quality are read from each source's text, so an option only appears when a source states it. Sorting reorders the sources inside each section. Your choice is remembered for the next title.
 
 ### A source's menu
 
@@ -115,8 +117,8 @@ Long-press a source, or right-click it.
 
 ![player-sources](images/player-sources.png)
 
-1. **Sources.** Opens the same list over the video. Pick another source and it carries on from where you are.
-2. **Episodes.** Pick another episode, then its source.
+1. **Sources.** Opens the sheet over the video. Pick another source and it carries on from where you are.
+2. **Episodes.** Pick another episode if it is series. Will be hidden for movies.
 
 ## How an addon works
 
@@ -139,12 +141,12 @@ Aggregators run on servers called **instances**. You don't need your own: many a
 
 ### Inside an addon
 
-Every addon has a **manifest**: the file its link points to. It says who the addon is and what it gives you. The tags on the Addons page come from it.
+Every addon has a **manifest**, it is the file its link points to. It says who the addon is and what it gives you. The tags on the Addons page come from it.
 
 ![addons-manifest](images/addons-manifest.png)
 
 1. **id, name, version.** Who the addon is.
-2. **resources.** What it gives you: `catalog`, `meta` (details), `stream`, `subtitles`.
+2. **resources.** What it gives you: `catalog`, `meta`, `stream`, `subtitles`.
 3. **types.** What it covers: `movie`, `series`, `channel`, `tv`.
 4. **idPrefixes.** Which titles it knows. `tt` means IMDb IDs.
 5. **catalogs.** The lists it adds, and what they can search or filter by.
@@ -162,11 +164,11 @@ To ask for something, the app adds to the addon's link:
 
 ### What a stream addon answers
 
-A stream addon doesn't send the video. It sends a list of places to play it from: the sources in the Sources sheet.
+A stream addon doesn't send the video. It sends a list of places to play it from.
 
 ![addons-streams](images/addons-streams.png)
 
-- **Torrent.** A magnet link: the video is downloaded in pieces from other people while you watch. See [[Torrents]].
+- **Torrent.** A magnet link. See [[Torrents]].
 - **Debrid.** A paid service downloads the torrent on its own servers and sends you the video.
 - **Direct.** A link to a video file on a server.
 - **External.** A link that opens in another app or website.
