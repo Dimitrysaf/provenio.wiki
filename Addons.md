@@ -99,7 +99,7 @@ Press **Play** and the Sources sheet opens with everything your addons found. Ea
 4. **Seeds.** Most or fewest first.
 5. **All qualities.** Shows every quality.
 6. **A quality.** Shows only the checked ones.
-> [NOTE]
+> [!NOTE]
 > Size, seeds and quality are read from each source's text, so an option only appears when a source states it. Sorting reorders the sources inside each section. Your choice is remembered for the next title.
 
 ### A source's menu
