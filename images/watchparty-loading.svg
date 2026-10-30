@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="524" rx="28" fill="#FDF8FD"/>
+<rect x="64" y="38" width="22" height="10" rx="5" fill="#6750A4"/>
+<text x="94" y="47" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Playing</text>
+<rect x="161.931" y="38" width="22" height="10" rx="5" fill="#CAC4D0"/>
+<text x="191.931" y="47" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Paused</text>
+<rect x="260.541" y="38" width="22" height="10" rx="5" fill="#EFB8C8"/>
+<text x="290.541" y="47" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Loading</text>
+<rect x="362.603" y="38" width="22" height="10" rx="5" fill="#7D5260"/>
+<text x="392.603" y="47" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">On their own</text>
+<circle cx="74" cy="72" r="10" fill="#1D1B20" stroke="#FDF8FD" stroke-width="2"/>
+<rect x="70" y="68" width="2.6" height="8" rx="1" fill="#FFFFFF"/>
+<rect x="75.4" y="68" width="2.6" height="8" rx="1" fill="#FFFFFF"/>
+<text x="90" y="76" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">pauses</text>
+<circle cx="165.542" cy="72" r="10" fill="#1D1B20" stroke="#FDF8FD" stroke-width="2"/>
+<path d="M163.0421875,67.5 L170.0421875,72 L163.0421875,76.5 Z" fill="#FFFFFF"/>
+<text x="181.542" y="76" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">plays</text>
+<circle cx="245.977" cy="72" r="10" fill="#1D1B20" stroke="#FDF8FD" stroke-width="2"/>
+<path d="M241.9765625,68 L245.9765625,72 L241.9765625,76 M245.9765625,68 L249.9765625,72 L245.9765625,76" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="261.977" y="76" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">jumps</text>
+<circle cx="330.758" cy="72" r="10" fill="#21005D" stroke="#FDF8FD" stroke-width="2"/>
+<text x="330.758" y="76.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">?</text>
+<text x="346.758" y="76" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">asks the host</text>
+<circle cx="456.984" cy="72" r="10" fill="#2E7D32" stroke="#FDF8FD" stroke-width="2"/>
+<path d="M452.484375,72 L455.984375,75.5 L461.484375,68.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="472.984" y="76" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">host taps Yes</text>
+<rect x="40" y="100" width="680" height="126" rx="20" fill="#F1ECF4"/>
+<text x="64" y="130" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Pause for everyone</text>
+<text x="64" y="151" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">The room waits until the guest has loaded, for at most the time you set.</text>
+<text x="64" y="184" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Host</text>
+<rect x="131" y="175" width="166" height="10" rx="5" fill="#6750A4"/>
+<rect x="299" y="175" width="166" height="10" rx="5" fill="#CAC4D0"/>
+<rect x="467" y="175" width="222" height="10" rx="5" fill="#6750A4"/>
+<text x="64" y="210" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Guest</text>
+<rect x="131" y="201" width="166" height="10" rx="5" fill="#6750A4"/>
+<rect x="299" y="201" width="166" height="10" rx="5" fill="#EFB8C8"/>
+<rect x="467" y="201" width="222" height="10" rx="5" fill="#6750A4"/>
+<rect x="40" y="240" width="680" height="126" rx="20" fill="#F1ECF4"/>
+<text x="64" y="270" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Keep up with the room</text>
+<text x="64" y="291" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">The room carries on. The guest's player loads ahead, at the host's time.</text>
+<text x="64" y="324" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Host</text>
+<rect x="131" y="315" width="558" height="10" rx="5" fill="#6750A4"/>
+<text x="64" y="350" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Guest</text>
+<rect x="131" y="341" width="166" height="10" rx="5" fill="#6750A4"/>
+<rect x="299" y="341" width="166" height="10" rx="5" fill="#EFB8C8"/>
+<rect x="467" y="341" width="222" height="10" rx="5" fill="#6750A4"/>
+<circle cx="466" cy="346" r="10" fill="#1D1B20" stroke="#FDF8FD" stroke-width="2"/>
+<path d="M462,342 L466,346 L462,350 M466,342 L470,346 L466,350" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="380" width="680" height="126" rx="20" fill="#F1ECF4"/>
+<text x="64" y="410" font-size="15" font-weight="600" fill="#1D1B20" text-anchor="start">Continue normally</text>
+<text x="64" y="431" font-size="13" font-weight="400" fill="#49454F" text-anchor="start">The room carries on. The guest carries on from where they stopped.</text>
+<text x="64" y="464" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Host</text>
+<rect x="131" y="455" width="558" height="10" rx="5" fill="#6750A4"/>
+<text x="64" y="490" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Guest</text>
+<rect x="131" y="481" width="166" height="10" rx="5" fill="#6750A4"/>
+<rect x="299" y="481" width="166" height="10" rx="5" fill="#EFB8C8"/>
+<rect x="467" y="481" width="222" height="10" rx="5" fill="#7D5260"/>
+</svg>

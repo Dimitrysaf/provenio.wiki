@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="376" rx="28" fill="#FDF8FD"/>
+<clipPath id="p2"><rect x="0" y="0" width="800" height="370" rx="24"/></clipPath>
+<g transform="translate(40,40) scale(0.8)"><g clip-path="url(#p2)">
+<defs><linearGradient id="p2-video" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B5560"/><stop offset="0.55" stop-color="#3A3540"/><stop offset="1" stop-color="#26232A"/></linearGradient><linearGradient id="p2-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.7"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient><linearGradient id="p2-bottom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.7"/></linearGradient><linearGradient id="p2-shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></linearGradient></defs>
+<rect width="800" height="370" fill="#141218"/>
+<rect width="800" height="370" fill="url(#p2-video)"/>
+<rect x="320" width="480" height="370" fill="url(#p2-shade)"/>
+<rect x="364" y="298" width="372" height="56" rx="28" fill="#000" fill-opacity="0.45"/>
+<text x="380" y="331" font-size="16" fill="#FFFFFF" fill-opacity="0.6">Message the room</text>
+<g transform="translate(700,314) scale(1)" fill="#FFFFFF"><path d="m3.4 20.4 17.45-7.48a1 1 0 0 0 0-1.84L3.4 3.6a.993.993 0 0 0-1.39.91L2 9.12c0 .5.37.93.87.99L17 12 2.87 13.88c-.5.07-.87.5-.87 1l.01 4.61c0 .71.73 1.2 1.39.91z"/></g>
+<g transform="translate(748,314) scale(1)" fill="#FFFFFF"><path d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z"/></g>
+<rect x="711.711" y="250" width="72.2891" height="40" rx="20" fill="#E8DEF8"/>
+<text x="747.855" y="275" font-size="14" font-weight="500" fill="#1D192B" text-anchor="middle">Yes</text>
+<text x="703.711" y="275" font-size="14" fill="#FFFFFF" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Asks to pause</text>
+<text x="602.6" y="275" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.8" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Maria</text>
+<text x="784" y="240" font-size="14" fill="#FFFFFF" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Starting now</text>
+<text x="692.506" y="240" font-size="14" font-weight="600" fill="#EADDFF" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Dimitris</text>
+<text x="784" y="216" font-size="14" fill="#FFFFFF" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Ready?</text>
+<text x="727.492" y="216" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.8" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Maria</text>
+<text x="784" y="192" font-size="14" font-style="italic" fill="#FFFFFF" fill-opacity="0.8" text-anchor="end" style="paint-order:stroke" stroke="#000" stroke-opacity="0.35" stroke-width="2">Nikos joined the room</text>
+</g>
+<rect x="0" y="0" width="800" height="370" rx="24" fill="none" stroke="#CAC4D0" stroke-width="2"/>
+</g>
+<line x1="700" y1="208.8" x2="673.2" y2="208.8" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="673.2" cy="208.8" r="4" fill="#E8710A"/>
+<circle cx="700" cy="208.8" r="13" fill="#E8710A"/>
+<text x="700" y="213.8" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="700" y1="256" x2="673.2" y2="256" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="673.2" cy="256" r="4" fill="#E8710A"/>
+<circle cx="700" cy="256" r="13" fill="#E8710A"/>
+<text x="700" y="261" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="700" y1="300.8" x2="673.2" y2="300.8" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="673.2" cy="300.8" r="4" fill="#E8710A"/>
+<circle cx="700" cy="300.8" r="13" fill="#E8710A"/>
+<text x="700" y="305.8" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="459.2" y1="357.2" x2="459.2" y2="327.2" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="459.2" cy="327.2" r="4" fill="#E8710A"/>
+<circle cx="459.2" cy="357.2" r="13" fill="#E8710A"/>
+<text x="459.2" y="362.2" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+</svg>

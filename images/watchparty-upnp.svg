@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="470" rx="28" fill="#FDF8FD"/>
+<rect x="80" y="40" width="640" height="390" rx="24" fill="#F1ECF4"/>
+<text x="104" y="76" font-size="17" font-weight="500" fill="#1D1B20" text-anchor="start">UPnP</text>
+<text x="104" y="97" font-size="12" font-weight="400" fill="#49454F" text-anchor="start">Often under Advanced, NAT or Network.</text>
+<rect x="96" y="116" width="608" height="48" rx="14" fill="#FFFFFF"/>
+<text x="116" y="146" font-size="15" font-weight="500" fill="#1D1B20" text-anchor="start">Enable UPnP</text>
+<rect x="636" y="124" width="52" height="32" rx="16" fill="#6750A4"/>
+<circle cx="672" cy="140" r="12" fill="#FFFFFF"/>
+<rect x="96" y="172" width="608" height="48" rx="14" fill="#FFFFFF"/>
+<text x="116" y="202" font-size="15" font-weight="500" fill="#1D1B20" text-anchor="start">Enable NAT-PMP</text>
+<rect x="636" y="180" width="52" height="32" rx="16" fill="#6750A4"/>
+<circle cx="672" cy="196" r="12" fill="#FFFFFF"/>
+<text x="104" y="262" font-size="14" font-weight="600" fill="#1D1B20" text-anchor="start">Port mappings</text>
+<text x="116" y="290" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Description</text>
+<text x="296" y="290" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Protocol</text>
+<text x="376" y="290" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">External port</text>
+<text x="486" y="290" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Internal IP</text>
+<text x="606" y="290" font-size="12" font-weight="500" fill="#49454F" text-anchor="start">Internal port</text>
+<rect x="96" y="302" width="608" height="44" rx="12" fill="#FFFFFF"/>
+<text x="116" y="329" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">Provenio watch party</text>
+<text x="296" y="329" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">TCP</text>
+<text x="376" y="329" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">47640</text>
+<text x="486" y="329" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">192.168.1.3</text>
+<text x="606" y="329" font-size="13" font-weight="400" fill="#1D1B20" text-anchor="start">47640</text>
+<text x="104" y="380" font-size="12" font-weight="400" fill="#49454F" text-anchor="start">Only listed while a room is open.</text>
+<line x1="40" y1="140" x2="96" y2="140" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="96" cy="140" r="4" fill="#E8710A"/>
+<circle cx="40" cy="140" r="13" fill="#E8710A"/>
+<text x="40" y="145" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="40" y1="196" x2="96" y2="196" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="96" cy="196" r="4" fill="#E8710A"/>
+<circle cx="40" cy="196" r="13" fill="#E8710A"/>
+<text x="40" y="201" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="40" y1="324" x2="96" y2="324" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="96" cy="324" r="4" fill="#E8710A"/>
+<circle cx="40" cy="324" r="13" fill="#E8710A"/>
+<text x="40" y="329" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</svg>

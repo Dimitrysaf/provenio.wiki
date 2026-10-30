@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="330" rx="28" fill="#FDF8FD"/>
+<text x="80" y="65" font-size="14" font-weight="500" fill="#49454F" text-anchor="start">Watch party</text>
+<path d="M96,80 H704 Q720,80 720,96 V148 Q720,152 716,152 H84 Q80,152 80,148 V96 Q80,80 96,80 Z" fill="#F1ECF4"/>
+<text x="96" y="112" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Create a room</text>
+<text x="96" y="133" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Your device hosts it, and anyone with its link can join from anywhere.</text>
+<path d="M84,154 H716 Q720,154 720,158 V222 Q720,226 716,226 H84 Q80,226 80,222 V158 Q80,154 84,154 Z" fill="#F1ECF4"/>
+<text x="96" y="186" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Scan an invite</text>
+<text x="96" y="207" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Scan the QR code on the host's screen.</text>
+<path d="M84,228 H716 Q720,228 720,232 V284 Q720,300 704,300 H96 Q80,300 80,284 V232 Q80,228 84,228 Z" fill="#F1ECF4"/>
+<text x="96" y="260" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Paste an invite link</text>
+<text x="96" y="281" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">The link the host shared with you.</text>
+<line x1="40" y1="116" x2="80" y2="116" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="116" r="4" fill="#E8710A"/>
+<circle cx="40" cy="116" r="13" fill="#E8710A"/>
+<text x="40" y="121" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="40" y1="190" x2="80" y2="190" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="190" r="4" fill="#E8710A"/>
+<circle cx="40" cy="190" r="13" fill="#E8710A"/>
+<text x="40" y="195" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="40" y1="264" x2="80" y2="264" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="264" r="4" fill="#E8710A"/>
+<circle cx="40" cy="264" r="13" fill="#E8710A"/>
+<text x="40" y="269" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</svg>

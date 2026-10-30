@@ -15,6 +15,7 @@ Provenio is a free, open-source media player for movies, series and anime. It wo
 - [[Device sync|Device-Sync]]
 - [[Tracking with Trakt and Simkl|Tracking]]
 - [[Casting to a TV|Casting]]
+- [[Watch party|Watch-Party]]
 
 ## Help
 - [[Troubleshooting]]

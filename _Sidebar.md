@@ -10,6 +10,7 @@
 - [[Tracking with Trakt and Simkl|Tracking]]
 - [[Casting to a TV|Casting]]
 - [[Torrents]]
+- [[Watch party|Watch-Party]]
 
 **Help**
 - [[Troubleshooting]]

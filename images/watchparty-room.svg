@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="590" rx="28" fill="#FDF8FD"/>
+<text x="80" y="55" font-size="14" font-weight="500" fill="#49454F" text-anchor="start">Room</text>
+<path d="M96,70 H704 Q720,70 720,86 V138 Q720,142 716,142 H84 Q80,142 80,138 V86 Q80,70 96,70 Z" fill="#F1ECF4"/>
+<text x="96" y="102" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Status</text>
+<text x="96" y="123" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Connected · 203.0.113.7:47640</text>
+<path d="M84,144 H716 Q720,144 720,148 V200 Q720,216 704,216 H96 Q80,216 80,200 V148 Q80,144 84,144 Z" fill="#F1ECF4"/>
+<text x="96" y="176" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Show the invite</text>
+<text x="96" y="197" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">A QR code and a link to share with the people you invite.</text>
+<text x="80" y="249" font-size="14" font-weight="500" fill="#49454F" text-anchor="start">Members (3 of 6)</text>
+<path d="M96,264 H704 Q720,264 720,280 V332 Q720,336 716,336 H84 Q80,336 80,332 V280 Q80,264 96,264 Z" fill="#F1ECF4"/>
+<text x="96" y="296" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Dimitris</text>
+<text x="96" y="317" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">You · Host</text>
+<path d="M84,338 H716 Q720,338 720,342 V390 Q720,394 716,394 H84 Q80,394 80,390 V342 Q80,338 84,338 Z" fill="#F1ECF4"/>
+<text x="96" y="372" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Maria</text>
+<path d="M84,396 H716 Q720,396 720,400 V436 Q720,452 704,452 H96 Q80,452 80,436 V400 Q80,396 84,396 Z" fill="#F1ECF4"/>
+<text x="96" y="430" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Nikos</text>
+<rect x="80" y="470" width="640" height="56" rx="28" fill="#B3261E"/>
+<g transform="translate(336.301,489) scale(0.75)" fill="#FFFFFF"><path d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z"/></g>
+<text x="362.301" y="503" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="start">Close the room</text>
+<line x1="40" y1="106" x2="80" y2="106" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="106" r="4" fill="#E8710A"/>
+<circle cx="40" cy="106" r="13" fill="#E8710A"/>
+<text x="40" y="111" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="40" y1="180" x2="80" y2="180" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="180" r="4" fill="#E8710A"/>
+<circle cx="40" cy="180" r="13" fill="#E8710A"/>
+<text x="40" y="185" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="40" y1="244" x2="74" y2="244" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="74" cy="244" r="4" fill="#E8710A"/>
+<circle cx="40" cy="244" r="13" fill="#E8710A"/>
+<text x="40" y="249" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="40" y1="366" x2="80" y2="366" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="366" r="4" fill="#E8710A"/>
+<circle cx="40" cy="366" r="13" fill="#E8710A"/>
+<text x="40" y="371" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<line x1="40" y1="498" x2="80" y2="498" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="498" r="4" fill="#E8710A"/>
+<circle cx="40" cy="498" r="13" fill="#E8710A"/>
+<text x="40" y="503" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+</svg>

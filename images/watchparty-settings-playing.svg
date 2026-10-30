@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="640" rx="28" fill="#FDF8FD"/>
+<text x="80" y="55" font-size="14" font-weight="500" fill="#49454F" text-anchor="start">Playing together</text>
+<path d="M96,70 H704 Q720,70 720,86 V138 Q720,142 716,142 H84 Q80,142 80,138 V86 Q80,70 96,70 Z" fill="#F1ECF4"/>
+<text x="96" y="102" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">When someone pauses</text>
+<text x="96" y="123" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Ask the host</text>
+<path d="M84,144 H716 Q720,144 720,148 V212 Q720,216 716,216 H84 Q80,216 80,212 V148 Q80,144 84,144 Z" fill="#F1ECF4"/>
+<text x="96" y="176" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">When someone skips</text>
+<text x="96" y="197" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Ask the host</text>
+<path d="M84,218 H716 Q720,218 720,222 V286 Q720,290 716,290 H84 Q80,290 80,286 V222 Q80,218 84,218 Z" fill="#F1ECF4"/>
+<text x="96" y="250" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">While someone is loading</text>
+<text x="96" y="271" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Pause for everyone</text>
+<path d="M84,292 H716 Q720,292 720,296 V360 Q720,364 716,364 H84 Q80,364 80,360 V296 Q80,292 84,292 Z" fill="#F1ECF4"/>
+<text x="96" y="324" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Wait for at most</text>
+<text x="96" y="345" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">As long as it takes</text>
+<path d="M84,366 H716 Q720,366 720,370 V434 Q720,438 716,438 H84 Q80,438 80,434 V370 Q80,366 84,366 Z" fill="#F1ECF4"/>
+<text x="96" y="398" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Keep everyone within</text>
+<text x="96" y="419" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">1 second</text>
+<path d="M84,440 H716 Q720,440 720,444 V508 Q720,512 716,512 H84 Q80,512 80,508 V444 Q80,440 84,440 Z" fill="#F1ECF4"/>
+<text x="96" y="472" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Match the host's subtitles and audio</text>
+<text x="96" y="493" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Guests switch to the subtitle and audio languages the host picks.</text>
+<rect x="653" y="461" width="50" height="30" rx="15" fill="#E6E0E9" stroke="#79747E" stroke-width="2"/>
+<circle cx="668" cy="476" r="8" fill="#79747E"/>
+<path d="M84,514 H716 Q720,514 720,518 V586 Q720,602 704,602 H96 Q80,602 80,586 V518 Q80,514 84,514 Z" fill="#F1ECF4"/>
+<text x="96" y="544" font-size="16" font-weight="400" fill="#1D1B20" text-anchor="start">Share my stream links</text>
+<text x="96" y="565" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Guests open the exact link you play. When off, they stream the torrent behind it</text>
+<text x="96" y="585" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">themselves, or find their own source for the same title.</text>
+<rect x="653" y="543" width="50" height="30" rx="15" fill="#E6E0E9" stroke="#79747E" stroke-width="2"/>
+<circle cx="668" cy="558" r="8" fill="#79747E"/>
+<line x1="40" y1="106" x2="80" y2="106" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="106" r="4" fill="#E8710A"/>
+<circle cx="40" cy="106" r="13" fill="#E8710A"/>
+<text x="40" y="111" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="40" y1="180" x2="80" y2="180" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="180" r="4" fill="#E8710A"/>
+<circle cx="40" cy="180" r="13" fill="#E8710A"/>
+<text x="40" y="185" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="40" y1="254" x2="80" y2="254" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="254" r="4" fill="#E8710A"/>
+<circle cx="40" cy="254" r="13" fill="#E8710A"/>
+<text x="40" y="259" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="40" y1="328" x2="80" y2="328" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="328" r="4" fill="#E8710A"/>
+<circle cx="40" cy="328" r="13" fill="#E8710A"/>
+<text x="40" y="333" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<line x1="40" y1="402" x2="80" y2="402" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="402" r="4" fill="#E8710A"/>
+<circle cx="40" cy="402" r="13" fill="#E8710A"/>
+<text x="40" y="407" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<line x1="40" y1="476" x2="80" y2="476" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="476" r="4" fill="#E8710A"/>
+<circle cx="40" cy="476" r="13" fill="#E8710A"/>
+<text x="40" y="481" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<line x1="40" y1="558" x2="80" y2="558" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="80" cy="558" r="4" fill="#E8710A"/>
+<circle cx="40" cy="558" r="13" fill="#E8710A"/>
+<text x="40" y="563" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+</svg>

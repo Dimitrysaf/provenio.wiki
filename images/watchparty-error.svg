@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Roboto, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="340" rx="28" fill="#FDF8FD"/>
+<rect x="180" y="40" width="400" height="236" rx="28" fill="#ECE6F0"/>
+<text x="204" y="88" font-size="24" font-weight="400" fill="#1D1B20" text-anchor="start">Couldn't open the room</text>
+<text x="204" y="127" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">Your router didn't open a port for the room, so no</text>
+<text x="204" y="147" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">one outside your network could join. Turn on UPnP</text>
+<text x="204" y="167" font-size="14" font-weight="400" fill="#49454F" text-anchor="start">or NAT-PMP in your router's settings, then try again.</text>
+<text x="524.992" y="237" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">Close</text>
+<text x="437.566" y="237" font-size="14" font-weight="500" fill="#6750A4" text-anchor="middle">I want help</text>
+<line x1="140" y1="137" x2="176" y2="137" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="176" cy="137" r="4" fill="#E8710A"/>
+<circle cx="140" cy="137" r="13" fill="#E8710A"/>
+<text x="140" y="142" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="437.566" y1="312" x2="437.566" y2="248" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="437.566" cy="248" r="4" fill="#E8710A"/>
+<circle cx="437.566" cy="312" r="13" fill="#E8710A"/>
+<text x="437.566" y="317" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="524.992" y1="312" x2="524.992" y2="248" stroke="#E8710A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="524.992" cy="248" r="4" fill="#E8710A"/>
+<circle cx="524.992" cy="312" r="13" fill="#E8710A"/>
+<text x="524.992" y="317" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</svg>
